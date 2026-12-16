@@ -130,7 +130,12 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-extra-card{background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:24px 28px;margin-top:24px;box-sizing:border-box}
 .news-featured-video{width:100%;max-width:720px;margin:16px auto}
 .news-featured-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#111}
-.news-featured-schedule{color:var(--gold-light);font-size:clamp(.85rem,2vw,1rem);font-weight:700}
+.news-special-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
+.news-special-overview img{width:100%;height:auto;border-radius:8px}
+.news-special-summary{font-size:.9rem;color:#ddd;line-height:1.8}
+.news-x-timeline{max-width:560px;margin:16px auto 0}
+.news-x-timeline .twitter-timeline{display:block;color:var(--gold-light);overflow-wrap:anywhere}
+@media(max-width:640px){.news-special-overview{grid-template-columns:1fr;gap:12px}}
 .news-extra-tag{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:10px}
 .news-extra-thumb{width:100%;border-radius:8px;display:block;margin-bottom:16px;max-height:240px;object-fit:cover}
 .news-extra-thumb-contain{width:100%;max-width:560px;height:auto;max-height:420px;border-radius:8px;display:block;margin:0 auto 16px;object-fit:contain;background:#111}
@@ -464,19 +469,48 @@ nav a{white-space:nowrap}
 
     <article class="news-extra-card fi">
       <h3 class="news-extra-title">営業-1グランプリ2026 総決算スペシャル 予告CM</h3>
-      <p class="news-featured-schedule">12月28日（月）12:00～15:00 BSよしもとで放送</p>
       <div class="news-featured-video">
         <iframe src="https://www.youtube.com/embed/wIpvbv4iqIc" title="営業-1グランプリ2026 総決算スペシャル 予告CM" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
       </div>
       <a href="https://youtu.be/wIpvbv4iqIc" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで予告CMを見る</a>
     </article>
 
+    <section class="news-extra-card fi" aria-labelledby="year-end-special-title">
+      <h3 id="year-end-special-title" class="news-extra-title">営業-1グランプリ2026 総決算スペシャル<br>～営業＆学園祭 出演回数ランキングTOP10～</h3>
+      <div class="news-special-overview">
+        <img src="https://bsyoshimoto.s3.ap-northeast-1.amazonaws.com/program/vuyKPBhMck7LbrVHpH0CnMoja3YLEy3prIpXU76f.jpg" loading="lazy" alt="営業-1グランプリ2026 総決算スペシャル 番組ビジュアル">
+        <div>
+          <p class="news-special-summary">総勢51名の営業芸人が集結する、番組初の3時間特番。営業と学園祭、それぞれの出演回数TOP10を発表します。芸人たちの活動を地域別に見る全国勢力図や、サバンナ八木の営業マニュアルもお届けします。</p>
+          <div class="news-info-grid">
+            <div class="news-info-box">
+              <div class="news-info-label">放送</div>
+              <p class="news-info-val"><time datetime="2026-12-28T12:00:00+09:00">12月28日（月）12:00</time>～15:00</p>
+              <p class="news-info-sub">BSよしもと（BS265ch・無料放送）</p>
+            </div>
+            <div class="news-info-box">
+              <div class="news-info-label">配信</div>
+              <p class="news-info-val"><time datetime="2026-12-28T15:00:00+09:00">12月28日（月）15:00</time>～</p>
+              <p class="news-info-sub">YouTubeで完全版をプレミア配信。TVerでも見逃し配信予定。</p>
+            </div>
+          </div>
+          <div class="news-extra-btns">
+            <a href="https://bsy.co.jp/programs/by0000030319" target="_blank" rel="noopener noreferrer" class="news-extra-btn">番組詳細・出演者</a>
+            <a href="https://www.youtube.com/@bsyoshimoto" target="_blank" rel="noopener noreferrer" class="news-extra-btn">BSよしもと公式YouTube</a>
+            <a href="https://prtimes.jp/main/html/rd/p/000005458.000029501.html" target="_blank" rel="noopener noreferrer" class="news-extra-btn">プレスリリース</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="news-extra-card fi" aria-labelledby="spinoff-title">
       <h3 id="spinoff-title" class="news-extra-title">営業-1グランプリ番外編 3作品情報</h3>
 
       <article class="news-sub-block">
         <h4 class="news-sub-title">中川家✕サバンナ＋おたけの鉄板トーク in もんじゃ竹の子二号店</h4>
-        <a href="https://youtu.be/n-TCpMxafQ8" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで「前半戦」完全版を見る</a>
+        <div class="news-extra-btns">
+          <a href="https://youtu.be/n-TCpMxafQ8" target="_blank" rel="noopener noreferrer" class="news-yt-btn">前半戦 完全版を見る</a>
+          <a href="https://youtu.be/Pg7KavPngJE" target="_blank" rel="noopener noreferrer" class="news-yt-btn">後半戦 完全版を見る</a>
+        </div>
       </article>
 
       <article class="news-sub-block">
@@ -486,8 +520,19 @@ nav a{white-space:nowrap}
 
       <article class="news-sub-block">
         <h4 class="news-sub-title">よしもと競馬倶楽部発足！</h4>
-        <p class="news-featured-schedule">12月13日（日）20:30～21:00 BSよしもとで放送</p>
+        <a href="https://youtu.be/klrBkLWC-sY" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで改訂完全版を見る</a>
       </article>
+    </section>
+
+    <section class="news-extra-card fi" aria-labelledby="official-x-title">
+      <h3 id="official-x-title" class="news-extra-title">営業-1グランプリ公式X</h3>
+      <div class="news-extra-btns">
+        <a href="https://x.com/eigyo1GP" target="_blank" rel="noopener noreferrer" class="news-extra-btn">公式アカウントを開く</a>
+        <a href="https://x.com/search?q=%23%E5%96%B6%E6%A5%AD1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer" class="news-extra-btn">#営業1グランプリの最新投稿を見る</a>
+      </div>
+      <div class="news-x-timeline">
+        <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xの投稿を見る</a>
+      </div>
     </section>
 
     <!-- 営業-1グランプリ Podcast -->
@@ -829,5 +874,6 @@ initAutoImages();
 .event-cta h2{color:#fff!important;font-size:32px!important;line-height:1.5!important;margin:0 0 24px!important}
 .event-cta .event-btn{display:inline-block!important;background:#d9272e!important;color:#fff!important;text-decoration:none!important;padding:14px 28px!important;border-radius:4px!important;font-weight:700!important}
 </style>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
