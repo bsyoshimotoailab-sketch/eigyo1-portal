@@ -143,8 +143,10 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-special-highlights{color:#ddd;font-size:.87rem;line-height:1.8;padding-left:1.25rem;margin-top:14px}
 .news-special-highlights li+li{margin-top:7px}
 .news-special-quotes,.news-x-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.news-special-quotes > div{padding:14px;background:rgba(255,255,255,.06);border-radius:8px}
-.news-special-quotes h5{font-size:.85rem;color:var(--gold-light);margin-bottom:5px}
+.news-special-quotes > div{display:grid;grid-template-columns:72px minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start;column-gap:12px;padding:14px;background:rgba(255,255,255,.06);border-radius:8px}
+.news-special-quotes img{grid-row:1 / span 2;width:100%;height:auto;border-radius:6px}
+@media(max-width:380px){.news-special-quotes > div{grid-template-columns:54px minmax(0,1fr)}}
+.news-special-quotes h4{font-size:.85rem;color:var(--gold-light);margin-bottom:5px}
 .news-special-quotes blockquote{font-size:.84rem;color:#eee;line-height:1.85}
 .news-x-grid{margin-top:16px;align-items:start}
 .news-x-card{min-width:0}
@@ -516,17 +518,20 @@ nav a{white-space:nowrap}
         <p class="news-special-summary">MC　サバンナ高橋</p>
         <p class="news-special-summary">ひな壇　サバンナ八木、かつみ♡さゆり、トータルテンボス、とにかく明るい安村、平成ノブシコブシ、藤崎マーケット、ガクテンソク、ジャングルポケット、ツートライブ、鬼越トマホーク、コロコロチキチキペッパーズ、豪快キャプテン、ダブルヒガシ ほか</p>
       </div>
-      <div class="news-cast">
-        <h4 class="news-special-heading">サバンナから総決算SPへのコメント</h4>
-        <div class="news-special-quotes">
-          <div>
-            <h5>八木 真澄</h5>
-            <blockquote>いよいよ営業-1グランプリの季節がやってきました<br>営業マニュアル、枯れたかなと思いきや、まだ、泉湧いてました<br>年末年始、こたつでミカンを食べながら見て欲しいです<br>見てくれたら、ウレシイタケー！</blockquote>
-          </div>
-          <div>
-            <h5>高橋 茂雄</h5>
-            <blockquote>一年の総決算です！<br>何が飛び出すのか！？<br>一体誰がグランプリに輝くのか！？<br>想像を絶する面白番組になることでしょう！<br>そして、吉本果汁が強すぎてみなさん胸焼けおこさないようにご注意しながら楽しみに待っていてください！！</blockquote>
-          </div>
+    </section>
+
+    <section class="news-extra-card fi" aria-labelledby="year-end-comments-title">
+      <h3 id="year-end-comments-title" class="news-extra-title">出演者コメント</h3>
+      <div class="news-special-quotes">
+        <div>
+          <img src="https://prcdn.freetls.fastly.net/release_image/29501/5458/29501-5458-f7a1585d561b9e6bad4bfbddbf642910-400x400.jpg" width="400" height="400" loading="lazy" alt="">
+          <h4>八木 真澄</h4>
+          <blockquote>いよいよ営業-1グランプリの季節がやってきました<br>営業マニュアル、枯れたかなと思いきや<br>まだ、泉湧いてました<br>年末年始、こたつでミカンを食べながら見て欲しいです<br>見てくれたら、ウレシイタケー！</blockquote>
+        </div>
+        <div>
+          <img src="https://prcdn.freetls.fastly.net/release_image/29501/5458/29501-5458-b184bd2d520606990684713fbc967824-400x400.jpg" width="400" height="400" loading="lazy" alt="">
+          <h4>高橋 茂雄</h4>
+          <blockquote>一年の総決算です！<br>何が飛び出すのか！？<br>一体誰がグランプリに輝くのか！？<br>想像を絶する面白番組になることでしょう！<br>そして、吉本果汁が強すぎてみなさん胸焼けおこさないようにご注意しながら楽しみに待っていてください！！</blockquote>
         </div>
       </div>
     </section>
