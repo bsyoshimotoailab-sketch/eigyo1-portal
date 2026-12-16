@@ -116,16 +116,12 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 @media(max-width:980px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}.video-grid,.manual-lead,.history-wrap,.cta-grid,.champ-grid{grid-template-columns:1fr}.r2c,.split-highlights{grid-template-columns:1fr}.qg{grid-template-columns:repeat(2,minmax(0,1fr))}.ftk{grid-template-columns:1fr;flex-direction:column;gap:20px}}
 @media(max-width:640px){.hero-sr{gap:12px}.hero-photo{min-height:460px}.qg{grid-template-columns:1fr}.gg{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.ri{grid-template-columns:36px 1fr auto;gap:10px;padding:12px 10px}.sc{grid-template-columns:1fr}.gi.wide{grid-column:span 1}.hero-note{display:none}}
 /* ── 最新情報カード ── */
-.news-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.news-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:20px}
 .news-info-box{background:rgba(255,255,255,.06);border-radius:8px;padding:16px}
 .news-info-label{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:6px}
 .news-info-val{color:#fff;font-weight:700;font-size:.9rem}
 .news-info-sub{color:#aaa;font-size:.78rem;margin-top:3px}
 .news-cast{border-top:1px solid rgba(255,255,255,.1);margin-top:20px;padding-top:16px}
-.news-cast-label{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:8px}
-.news-logo{text-align:center;margin:24px 0 28px}
-.news-logo img{width:360px;max-width:80%;height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
-@media(max-width:640px){.news-logo{margin:20px 0 24px}.news-logo img{width:260px;max-width:90%}}
 /* ── 追加ニュースカード ── */
 .news-extra-card{background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:24px 28px;margin-top:24px;box-sizing:border-box}
 .news-featured-video{width:100%;max-width:720px;margin:16px auto}
@@ -133,7 +129,15 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-special-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
 .news-special-overview img{width:100%;height:auto;border-radius:8px}
 .news-special-summary{font-size:.9rem;color:#ddd;line-height:1.8}
-.news-x-timeline{max-width:560px;margin:16px auto 0}
+.news-special-heading{font-size:.95rem;color:var(--gold-light);margin-bottom:8px}
+.news-special-highlights{color:#ddd;font-size:.87rem;line-height:1.8;padding-left:1.25rem;margin-top:14px}
+.news-special-highlights li+li{margin-top:7px}
+.news-special-quotes,.news-x-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-special-quotes > div{padding:14px;background:rgba(255,255,255,.06);border-radius:8px}
+.news-special-quotes h5{font-size:.85rem;color:var(--gold-light);margin-bottom:5px}
+.news-special-quotes blockquote{font-size:.84rem;color:#eee;line-height:1.85}
+.news-x-grid{margin-top:16px;align-items:start}
+@media(max-width:640px){.news-special-quotes,.news-x-grid{grid-template-columns:1fr}}
 .news-x-timeline .twitter-timeline{display:block;color:var(--gold-light);overflow-wrap:anywhere}
 @media(max-width:640px){.news-special-overview{grid-template-columns:1fr;gap:12px}}
 .news-extra-tag{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:10px}
@@ -146,31 +150,12 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-sub-text{font-size:.8rem;color:#ccc;line-height:1.8;margin-bottom:10px}
 .news-yt-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);color:var(--gold-light);padding:7px 18px;font-size:.75rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
 .news-yt-btn:hover{background:var(--gold);color:var(--black)}
-.news-podcast-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.news-podcast-item{text-align:center}
-.news-podcast-item img{width:100%;border-radius:8px;display:block;margin-bottom:10px;object-fit:cover}
-.news-podcast-name{font-size:.82rem;font-weight:700;color:var(--gold-light);margin-bottom:8px}
-.news-extra-note{font-size:.75rem;color:#888;margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
 .news-extra-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .news-extra-btn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--gold);color:var(--gold-light);padding:7px 16px;font-size:.75rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
 .news-extra-btn:hover{background:var(--gold);color:var(--black)}
 .news-extra-btn.is-disabled{border-color:#555;color:#666;pointer-events:none;opacity:.55;cursor:not-allowed}
-@media(max-width:640px){.news-podcast-duo{grid-template-columns:1fr}.news-extra-card{padding:20px 18px}}
+@media(max-width:640px){.news-extra-card{padding:20px 18px}}
 /* ── コメントアコーディオン ── */
-.cmnt-wrap{margin-top:32px}
-.cmnt-sec-label{font-size:.6rem;letter-spacing:.25em;color:var(--gold);font-weight:700;margin-bottom:14px}
-.cmnt-block{border-bottom:1px solid rgba(255,255,255,.12);overflow:hidden}
-.cmnt-toggle{width:100%;background:none;border:none;font-family:var(--font);font-size:.88rem;font-weight:700;text-align:left;padding:16px 0;cursor:pointer;color:#ddd;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .3s}
-.cmnt-toggle:hover{color:var(--gold-light)}
-.cmnt-icon{font-size:1.2rem;color:var(--gold);flex-shrink:0;transition:transform .3s}
-.cmnt-block.open .cmnt-icon{transform:rotate(45deg)}
-.cmnt-body{max-height:0;overflow:hidden;transition:max-height .5s ease}
-.cmnt-block.open .cmnt-body{max-height:1200px}
-.cmnt-inner{display:grid;grid-template-columns:180px 1fr;gap:22px;padding:4px 0 24px;align-items:start}
-.cmnt-photo{width:100%;border-radius:10px;object-fit:contain;background:rgba(255,255,255,.05)}
-.cmnt-person{margin-top:18px}.cmnt-person:first-child{margin-top:0}
-.cmnt-name{display:block;font-size:.7rem;font-weight:700;color:var(--gold-light);letter-spacing:.1em;margin-bottom:5px}
-.cmnt-body p,.cmnt-inner p{font-size:.82rem;color:#eaeaea;line-height:1.9}
 /* ── 書籍化ブロック ── */
 .book-block{background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:28px;margin-top:32px}
 .book-inner{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:start;margin-top:16px}
@@ -182,7 +167,7 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .book-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
 .book-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);color:var(--gold-light);padding:8px 20px;font-size:.76rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
 .book-btn:hover{background:var(--gold);color:var(--black)}
-@media(max-width:640px){.cmnt-inner{grid-template-columns:1fr}.book-inner{grid-template-columns:1fr}}
+@media(max-width:640px){.book-inner{grid-template-columns:1fr}}
 /* ── UIアニメーション ── */
 .card img,.video-card img{transition:transform .35s ease}
 .card:hover img,.video-card:hover img{transform:scale(1.04)}
@@ -480,7 +465,13 @@ nav a{white-space:nowrap}
       <div class="news-special-overview">
         <img src="https://bsyoshimoto.s3.ap-northeast-1.amazonaws.com/program/vuyKPBhMck7LbrVHpH0CnMoja3YLEy3prIpXU76f.jpg" loading="lazy" alt="営業-1グランプリ2026 総決算スペシャル 番組ビジュアル">
         <div>
-          <p class="news-special-summary">総勢51名の営業芸人が集結する、番組初の3時間特番。営業と学園祭、それぞれの出演回数TOP10を発表します。芸人たちの活動を地域別に見る全国勢力図や、サバンナ八木の営業マニュアルもお届けします。</p>
+          <p class="news-special-summary">番組初の3時間特番！ 全国のイベントや学園祭を盛り上げる営業芸人たちの活躍と、その舞台裏に迫ります。</p>
+          <ul class="news-special-highlights">
+            <li><strong>営業・学園祭の出演回数ランキングTOP10</strong>　ジョイマンは営業部門で4連覇なるか。学園祭で最も多く呼ばれた芸人も発表します。</li>
+            <li><strong>吉本芸人の全国勢力図</strong>　芸人目線で全国を分析し、いま営業が盛り上がっている地域を発表します。</li>
+            <li><strong>あなたの知らない営業の世界</strong>　ニッチなジャンルで活躍する芸人たちの営業を紹介します。</li>
+            <li><strong>サバンナ八木の営業マニュアル</strong>　営業の現場で培った知恵や名言が飛び出します。</li>
+          </ul>
           <div class="news-info-grid">
             <div class="news-info-box">
               <div class="news-info-label">放送</div>
@@ -488,15 +479,34 @@ nav a{white-space:nowrap}
               <p class="news-info-sub">BSよしもと（BS265ch・無料放送）</p>
             </div>
             <div class="news-info-box">
-              <div class="news-info-label">配信</div>
+              <div class="news-info-label">YouTube完全版</div>
               <p class="news-info-val"><time datetime="2026-12-28T15:00:00+09:00">12月28日（月）15:00</time>～</p>
-              <p class="news-info-sub">YouTubeで完全版をプレミア配信。TVerでも見逃し配信予定。</p>
+              <p class="news-info-sub">放送に収まりきらなかったシーンも含めてプレミア配信</p>
             </div>
           </div>
           <div class="news-extra-btns">
             <a href="https://bsy.co.jp/programs/by0000030319" target="_blank" rel="noopener noreferrer" class="news-extra-btn">番組詳細・出演者</a>
             <a href="https://www.youtube.com/@bsyoshimoto" target="_blank" rel="noopener noreferrer" class="news-extra-btn">BSよしもと公式YouTube</a>
+            <a href="https://tver.jp/" target="_blank" rel="noopener noreferrer" class="news-extra-btn">TVer</a>
             <a href="https://prtimes.jp/main/html/rd/p/000005458.000029501.html" target="_blank" rel="noopener noreferrer" class="news-extra-btn">プレスリリース</a>
+          </div>
+        </div>
+      </div>
+      <div class="news-cast">
+        <h4 class="news-special-heading">出演者</h4>
+        <p class="news-special-summary">MC　サバンナ高橋</p>
+        <p class="news-special-summary">ひな壇　サバンナ八木、かつみ♡さゆり、トータルテンボス、とにかく明るい安村、平成ノブシコブシ、藤崎マーケット、ガクテンソク、ジャングルポケット、ツートライブ、鬼越トマホーク、コロコロチキチキペッパーズ、豪快キャプテン、ダブルヒガシ ほか</p>
+      </div>
+      <div class="news-cast">
+        <h4 class="news-special-heading">サバンナから総決算SPへのコメント</h4>
+        <div class="news-special-quotes">
+          <div>
+            <h5>八木 真澄</h5>
+            <blockquote>いよいよ営業-1グランプリの季節がやってきました<br>営業マニュアル、枯れたかなと思いきや、まだ、泉湧いてました<br>年末年始、こたつでミカンを食べながら見て欲しいです<br>見てくれたら、ウレシイタケー！</blockquote>
+          </div>
+          <div>
+            <h5>高橋 茂雄</h5>
+            <blockquote>一年の総決算です！<br>何が飛び出すのか！？<br>一体誰がグランプリに輝くのか！？<br>想像を絶する面白番組になることでしょう！<br>そして、吉本果汁が強すぎてみなさん胸焼けおこさないようにご注意しながら楽しみに待っていてください！！</blockquote>
           </div>
         </div>
       </div>
@@ -525,86 +535,24 @@ nav a{white-space:nowrap}
     </section>
 
     <section class="news-extra-card fi" aria-labelledby="official-x-title">
-      <h3 id="official-x-title" class="news-extra-title">営業-1グランプリ公式X</h3>
+      <h3 id="official-x-title" class="news-extra-title">Xの番組情報</h3>
       <div class="news-extra-btns">
         <a href="https://x.com/eigyo1GP" target="_blank" rel="noopener noreferrer" class="news-extra-btn">公式アカウントを開く</a>
         <a href="https://x.com/search?q=%23%E5%96%B6%E6%A5%AD1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer" class="news-extra-btn">#営業1グランプリの最新投稿を見る</a>
       </div>
-      <div class="news-x-timeline">
-        <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xの投稿を見る</a>
+      <div class="news-x-grid">
+        <div class="news-x-timeline">
+          <h4 class="news-special-heading">番組公式の投稿</h4>
+          <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xの投稿を見る</a>
+        </div>
+        <div>
+          <h4 class="news-special-heading">出演者の告知</h4>
+          <blockquote class="twitter-tweet" data-theme="dark" data-lang="ja" data-dnt="true" data-conversation="none">
+            <a class="news-extra-btn" href="https://x.com/kumadamasashi/status/2130464544971796936" target="_blank" rel="noopener noreferrer">くまだまさしの総決算SP告知を見る</a>
+          </blockquote>
+        </div>
       </div>
     </section>
-
-    <!-- 営業-1グランプリ Podcast -->
-    <div class="news-extra-card fi">
-      <div class="news-extra-tag">PODCAST</div>
-      <h3 class="news-extra-title">営業-1グランプリ初のPodcast企画 配信決定</h3>
-      <p style="font-size:.84rem;color:#ccc;line-height:1.85;margin-bottom:4px">営業-1グランプリ初のPodcast企画が配信決定。<br>2026上半期SP放送を盛り上げるべく、MC・サバンナ八木が、上京したての初参戦2組と60分トーク。<br>大阪の濃すぎる話や、今回の営業-1収録の予想まで語ります。</p>
-
-      <div class="news-podcast-duo">
-        <div class="news-podcast-item">
-          <a href="https://youtu.be/4Ulemlat370?si=LFeCYLk6zY3kEU1W" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/news/news-podcast.higashi.png" alt="営業-1グランプリPodcast ダブルヒガシ" loading="lazy">
-          </a>
-          <div class="news-podcast-name">ダブルヒガシ</div>
-          <a href="https://youtu.be/4Ulemlat370?si=LFeCYLk6zY3kEU1W" target="_blank" rel="noopener noreferrer" class="news-yt-btn">▶ 動画を見る</a>
-        </div>
-        <div class="news-podcast-item">
-          <a href="https://youtu.be/0Cz2YCgY7sM?si=erT8Xfttluogo42p" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/news/news-podcast.tuto.png" alt="営業-1グランプリPodcast ツートライブ" loading="lazy">
-          </a>
-          <div class="news-podcast-name">ツートライブ</div>
-          <a href="https://youtu.be/0Cz2YCgY7sM?si=erT8Xfttluogo42p" target="_blank" rel="noopener noreferrer" class="news-yt-btn">▶ 動画を見る</a>
-        </div>
-      </div>
-      <div class="news-extra-note">Spotify、Amazon Music、YouTube Musicでも配信中。</div>
-    </div><!-- /Podcast カード -->
-
-    <!-- 番組情報カード -->
-    <div class="fi" style="background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:28px 28px 24px;margin-top:24px">
-      <div class="sl" style="border-color:var(--gold-light);color:var(--gold-light);margin-bottom:14px">2026 上半期スペシャル</div>
-      <div class="news-logo">
-        <img src="assets/logos/eigyo1_logo_2026kami.png?v=2" alt="営業-1グランプリ2026上半期スペシャル" loading="lazy">
-      </div>
-      <h3 style="font-family:var(--font-a);font-size:clamp(1.15rem,3vw,1.7rem);font-weight:900;color:#fff;line-height:1.45;margin-bottom:10px">『営業‐1グランプリ2026上半期スペシャル』</h3>
-      <p style="color:var(--gold-light);font-weight:700;font-size:.88rem;margin-bottom:20px">原点回帰のシリーズ第６弾！サバンナ八木流「営業マニュアル」待望の書籍化も発表！</p>
-      <div class="news-info-grid">
-        <div class="news-info-box">
-          <div class="news-info-label">放送情報</div>
-          <div class="news-info-val">2026年7月5日（日）13:00～15:00</div>
-          <div class="news-info-sub">BSよしもと（BS265ch）無料放送</div>
-        </div>
-        <div class="news-info-box">
-          <div class="news-info-label">配信情報</div>
-          <div class="news-info-val"><a href="https://youtube.com/@bsyoshimoto?si=yVymT4-cgCPo7-l8" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">BSよしもと公式YouTube</a>プレミア配信（完全版）15:00～</div>
-          <div class="news-info-sub">TVer配信：15:00～</div>
-        </div>
-      </div>
-      <div class="news-cast">
-        <div class="news-cast-label">出演者</div>
-        <p style="color:#ccc;font-size:.8rem;line-height:1.95">サバンナ、かつみ♡さゆり・かつみ♡、トータルテンボス、椿鬼奴、平成ノブシコブシ、とにかく明るい安村、ミサイルマン・西代、グランジ・大、スリムクラブ、ガクテンソク、ジャングルポケット、ツートライブ、鬼越トマホーク、コロコロチキチキペッパーズ、ダブルヒガシ、たくろう、フースーヤ、ドンデコルテ</p>
-      </div>
-    </div>
-
-    <!-- 出演者コメント アコーディオン -->
-    <div class="cmnt-wrap fi">
-      <div class="cmnt-sec-label">出演者コメント</div>
-
-      <!-- サバンナ -->
-      <div class="cmnt-inner">
-        <img src="images/news/savanna.jpg" alt="サバンナ" class="cmnt-photo" loading="lazy" onerror="this.style.display='none'">
-        <div>
-          <div class="cmnt-person">
-            <span class="cmnt-name">八木 真澄</span>
-            <p>営業-1グランプリ2026年上半期スペシャルの放送が決定しました。<br>すでに、ものすごい数の打ち合わせをして準備しています。もう営業マニュアルないかなと思うんですが、まだありました。<br>そして、書籍化決定しました。芸人だけでなく、皆さまにも使える内容になっています。<br>営業-1グランプリの最新をチェックしてくださいね。</p>
-          </div>
-          <div class="cmnt-person">
-            <span class="cmnt-name">高橋 茂雄</span>
-            <p>芸人のすごさ。芸人のつらさ。芸人のおもしろさ。<br>営業-1グランプリを見ると芸人の本当の姿がよくわかります。<br>今回もそんな芸人の素晴らしさが爆発することと思います。上半期に起こった事件の数々を楽しみましょう！</p>
-          </div>
-        </div>
-      </div>
-    </div><!-- /cmnt-wrap -->
 
     <!-- 書籍化情報 -->
     <div class="book-block fi" id="book-info">
@@ -720,13 +668,6 @@ function initAutoImages(){
 }
 
 
-
-function toggleCmnt(btn){
-  const block=btn.parentElement;
-  const isOpen=block.classList.contains('open');
-  document.querySelectorAll('.cmnt-block').forEach(b=>b.classList.remove('open'));
-  if(!isOpen) block.classList.add('open');
-}
 
 const obs=new IntersectionObserver(e=>{
   e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('v')})
