@@ -128,6 +128,16 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-featured-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#111}
 .news-special-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
 .news-special-overview img{width:100%;height:auto;border-radius:8px}
+.news-program-image{display:block}
+.news-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news-video-link{display:block;color:#fff;text-decoration:none;font-size:.85rem;font-weight:700}
+.news-video-thumb{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;background:#141414;border-radius:8px}
+.news-video-thumb img{width:100%;height:100%;object-fit:cover}
+.news-video-play{position:absolute;bottom:10px;right:10px;padding:3px 10px;border-radius:4px;background:#202020;color:#fff;font-size:.7rem}
+.news-video-caption{display:block;margin-top:7px;line-height:1.55}
+.news-video-link:hover .news-video-caption{color:var(--gold-light)}
+.news-video-link:focus-visible,.news-program-image:focus-visible,.news-x-live summary:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:480px){.news-video-grid{grid-template-columns:1fr}}
 .news-special-summary{font-size:.9rem;color:#ddd;line-height:1.8}
 .news-special-heading{font-size:.95rem;color:var(--gold-light);margin-bottom:8px}
 .news-special-highlights{color:#ddd;font-size:.87rem;line-height:1.8;padding-left:1.25rem;margin-top:14px}
@@ -137,6 +147,13 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 .news-special-quotes h5{font-size:.85rem;color:var(--gold-light);margin-bottom:5px}
 .news-special-quotes blockquote{font-size:.84rem;color:#eee;line-height:1.85}
 .news-x-grid{margin-top:16px;align-items:start}
+.news-x-card{min-width:0}
+.news-x-card > blockquote.twitter-tweet{padding:16px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:#171717;color:#eee}
+.news-x-card blockquote p{margin-bottom:10px;font-size:.9rem}
+.news-x-card blockquote a{color:var(--gold-light);font-size:.8rem}
+.news-x-live{margin-top:16px}
+.news-x-live summary{width:fit-content;cursor:pointer;color:var(--gold-light);font-size:.85rem;font-weight:700}
+.news-x-timeline{max-width:560px;margin-top:12px}
 @media(max-width:640px){.news-special-quotes,.news-x-grid{grid-template-columns:1fr}}
 .news-x-timeline .twitter-timeline{display:block;color:var(--gold-light);overflow-wrap:anywhere}
 @media(max-width:640px){.news-special-overview{grid-template-columns:1fr;gap:12px}}
@@ -463,7 +480,9 @@ nav a{white-space:nowrap}
     <section class="news-extra-card fi" aria-labelledby="year-end-special-title">
       <h3 id="year-end-special-title" class="news-extra-title">営業-1グランプリ2026 総決算スペシャル<br>～営業＆学園祭 出演回数ランキングTOP10～</h3>
       <div class="news-special-overview">
-        <img src="https://bsyoshimoto.s3.ap-northeast-1.amazonaws.com/program/vuyKPBhMck7LbrVHpH0CnMoja3YLEy3prIpXU76f.jpg" loading="lazy" alt="営業-1グランプリ2026 総決算スペシャル 番組ビジュアル">
+        <a class="news-program-image" href="https://bsy.co.jp/programs/by0000030319" target="_blank" rel="noopener noreferrer">
+          <img src="https://bsyoshimoto.s3.ap-northeast-1.amazonaws.com/program/vuyKPBhMck7LbrVHpH0CnMoja3YLEy3prIpXU76f.jpg" loading="lazy" alt="営業-1グランプリ2026 総決算スペシャルの番組詳細を見る">
+        </a>
         <div>
           <p class="news-special-summary">番組初の3時間特番！ 全国のイベントや学園祭を盛り上げる営業芸人たちの活躍と、その舞台裏に迫ります。</p>
           <ul class="news-special-highlights">
@@ -517,21 +536,40 @@ nav a{white-space:nowrap}
 
       <article class="news-sub-block">
         <h4 class="news-sub-title">中川家✕サバンナ＋おたけの鉄板トーク in もんじゃ竹の子二号店</h4>
-        <div class="news-extra-btns">
-          <a href="https://youtu.be/n-TCpMxafQ8" target="_blank" rel="noopener noreferrer" class="news-yt-btn">前半戦 完全版を見る</a>
-          <a href="https://youtu.be/Pg7KavPngJE" target="_blank" rel="noopener noreferrer" class="news-yt-btn">後半戦 完全版を見る</a>
+        <div class="news-video-grid">
+          <a class="news-video-link" href="https://youtu.be/n-TCpMxafQ8" target="_blank" rel="noopener noreferrer" aria-label="中川家✕サバンナ＋おたけの鉄板トーク 前半戦 完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/n-TCpMxafQ8/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">前半戦 完全版</span>
+          </a>
+          <a class="news-video-link" href="https://youtu.be/Pg7KavPngJE" target="_blank" rel="noopener noreferrer" aria-label="中川家✕サバンナ＋おたけの鉄板トーク 後半戦 完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/Pg7KavPngJE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">後半戦 完全版</span>
+          </a>
         </div>
       </article>
 
-      <article class="news-sub-block">
-        <h4 class="news-sub-title">ジョイマン3連覇ご褒美特番〜なんだこいつら密着SP〜</h4>
-        <a href="https://youtu.be/TjQ0oIcKspc" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeでジョイマンの特番を見る</a>
-      </article>
-
-      <article class="news-sub-block">
-        <h4 class="news-sub-title">よしもと競馬倶楽部発足！</h4>
-        <a href="https://youtu.be/klrBkLWC-sY" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで改訂完全版を見る</a>
-      </article>
+      <div class="news-sub-block news-video-grid">
+          <a class="news-video-link" href="https://youtu.be/TjQ0oIcKspc" target="_blank" rel="noopener noreferrer" aria-label="ジョイマン3連覇ご褒美特番〜なんだこいつら密着SP〜をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/TjQ0oIcKspc/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">ジョイマン3連覇ご褒美特番〜なんだこいつら密着SP〜</span>
+          </a>
+          <a class="news-video-link" href="https://youtu.be/klrBkLWC-sY" target="_blank" rel="noopener noreferrer" aria-label="よしもと競馬倶楽部発足！ 改訂完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/klrBkLWC-sY/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">よしもと競馬倶楽部発足！ 改訂完全版</span>
+          </a>
+      </div>
     </section>
 
     <section class="news-extra-card fi" aria-labelledby="official-x-title">
@@ -541,17 +579,27 @@ nav a{white-space:nowrap}
         <a href="https://x.com/search?q=%23%E5%96%B6%E6%A5%AD1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer" class="news-extra-btn">#営業1グランプリの最新投稿を見る</a>
       </div>
       <div class="news-x-grid">
-        <div class="news-x-timeline">
+        <div class="news-x-card">
           <h4 class="news-special-heading">番組公式の投稿</h4>
-          <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xの投稿を見る</a>
+          <blockquote class="twitter-tweet" data-theme="dark" data-lang="ja" data-dnt="true" data-conversation="none">
+            <p lang="ja">【営業1グランプリ2026総決算SP】<br>OA)12/28(月)12:00〜15:00<br>最長オープニング150分収録</p>
+            <a href="https://x.com/eigyo1GP/status/2130349858024542381" target="_blank" rel="noopener noreferrer">営業-1グランプリ【公式】の投稿</a>
+          </blockquote>
         </div>
-        <div>
+        <div class="news-x-card">
           <h4 class="news-special-heading">出演者の告知</h4>
           <blockquote class="twitter-tweet" data-theme="dark" data-lang="ja" data-dnt="true" data-conversation="none">
-            <a class="news-extra-btn" href="https://x.com/kumadamasashi/status/2130464544971796936" target="_blank" rel="noopener noreferrer">くまだまさしの総決算SP告知を見る</a>
+            <p lang="ja">1時間出演する予定が10分だけになってしまいました</p>
+            <a href="https://x.com/kumadamasashi/status/2130464544971796936" target="_blank" rel="noopener noreferrer">くまだまさしの総決算SP告知</a>
           </blockquote>
         </div>
       </div>
+      <details class="news-x-live">
+        <summary>番組公式のタイムラインを開く</summary>
+        <div class="news-x-timeline">
+          <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xで最新投稿を見る</a>
+        </div>
+      </details>
     </section>
 
     <!-- 書籍化情報 -->
