@@ -326,25 +326,34 @@ header nav .nav-tour-cta,header nav .ncta{padding:9px 7px;font-size:11px!importa
 header .hbr{padding:8px}
 }
 @media(max-width:359px){header nav .ncta{display:none}}
+</style><style>header .logo img{height:52px;width:auto}#mn a{display:block}header nav .nav-tour-cta{white-space:nowrap}#lv{scroll-margin-top:68px}</style><style>
+header .h-inner{display:flex;align-items:center;justify-content:space-between;margin:0 auto;height:68px;max-width:1320px;padding:0 clamp(16px,4vw,40px)}
+@media(max-width:520px){header .h-inner{padding:0 8px;gap:5px}}
+@media(min-width:901px){header nav a.nav-diagnosis-button{display:block!important}}
+header nav a.nav-diagnosis-button,header nav a.nav-tour-cta{display:block;background:linear-gradient(135deg,#c9a227,#f0d060,#c9a227);color:#3a2800!important;padding:8px 14px;font-size:.72rem!important;font-weight:700!important;border-radius:4px;box-shadow:0 2px 6px rgba(184,146,46,.35)}
+header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
+@media(max-width:1250px){header nav a:not(.ncta):not(.nav-tour-cta):not(.nav-diagnosis-button){display:none}}
+@media(max-width:900px){header nav a.nav-diagnosis-button{display:none}}
+@media(max-width:520px){header nav a.nav-tour-cta{padding:9px 7px;font-size:11px!important}}
 </style></head>
 <body>
 
 <!-- ヘッダー -->
 <header>
   <div class="h-inner">
-    <a href="index.html" class="logo">
+    <a href="index.html?v=1223nav9" class="logo">
       <img src="review26/logo.webp" alt="営業-1グランプリ ロゴ" onerror="this.style.display='none'">
     </a>
     <nav>
-      <a href="index.html#lv">最新情報</a>
-      <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
-      <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
-      <a href="photo-gallery.html">写真館</a>
-      <a href="archive-docs.html">資料館</a>
-      <a href="goods.html">グッズ</a>
-      <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
-      <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html">営業タイプ診断</a>
-      <a href="tour.html" class="nav-tour-cta">全国ツアー情報</a>
+      <a href="index.html?v=1223nav9#lv">最新情報</a>
+      <a href="buzz100.html?v=1223nav9">バズり動画100</a>
+      <a href="manual-best.html?v=1223nav9">吉本営業マニュアル＆ベスト企画</a>
+      <a href="photo-gallery.html?v=1223nav9">写真館</a>
+      <a href="archive-docs.html?v=1223nav9">資料館</a>
+      <a href="goods.html?v=1223nav9">グッズ</a>
+      <a href="timeline.html?v=1223nav9">シリーズ年表</a>
+      <a href="diagnosis.html?v=1223nav9" class="nav-diagnosis-button">営業タイプ診断</a>
+      <a href="tour.html?v=1223nav9" class="nav-tour-cta">全国ツアー情報</a>
       <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="ncta">イベント出演依頼</a>
       <button class="hbr" onclick="document.getElementById('mn').classList.toggle('open')" aria-label="メニュー">
         <span></span><span></span><span></span>
@@ -352,19 +361,17 @@ header .hbr{padding:8px}
     </nav>
   </div>
 </header>
-
-<!-- モバイルナビ -->
-<div class="mnav" id="mn">
-  <a href="index.html">TOP</a>
-  <a href="index.html#lv">最新情報</a>
-  <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
-  <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
-  <a href="photo-gallery.html">写真館</a>
-  <a href="archive-docs.html">資料館</a>
-  <a href="goods.html">グッズ</a>
-  <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
-  <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html">営業タイプ診断</a>
-  <a href="tour.html" class="mnav-tour">全国ツアー情報</a>
+<div class="mnav" id="mn" onclick="if(event.target.closest('a'))this.classList.remove('open')">
+  <a href="index.html?v=1223nav9">TOP</a>
+  <a href="index.html?v=1223nav9#lv">最新情報</a>
+  <a href="buzz100.html?v=1223nav9">バズり動画100</a>
+  <a href="manual-best.html?v=1223nav9">吉本営業マニュアル＆ベスト企画</a>
+  <a href="photo-gallery.html?v=1223nav9">写真館</a>
+  <a href="archive-docs.html?v=1223nav9">資料館</a>
+  <a href="goods.html?v=1223nav9">グッズ</a>
+  <a href="timeline.html?v=1223nav9">シリーズ年表</a>
+  <a href="diagnosis.html?v=1223nav9">営業タイプ診断</a>
+  <a href="tour.html?v=1223nav9" class="mnav-tour">全国ツアー情報</a>
   <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
 </div>
 
@@ -382,7 +389,7 @@ header .hbr{padding:8px}
   <!-- パンくず -->
   <div class="breadcrumb">
     <div class="bc-inner">
-      <a href="index.html">TOP</a>
+      <a href="index.html?v=1223nav9">TOP</a>
       <span class="bc-sep">›</span>
       <span class="current">グッズ</span>
     </div>
@@ -760,9 +767,9 @@ header .hbr{padding:8px}
 
   <!-- 下部導線 -->
   <div class="bottom-nav">
-    <a href="https://eigyo1gp.bsy.co.jp/manual-best.html" class="bottom-link">吉本営業マニュアル＆ベスト企画</a>
-    <a href="https://eigyo1gp.bsy.co.jp/buzz100.html" class="bottom-link">バズり動画ベスト100</a>
-    <a href="index.html" class="bottom-link">TOPへ戻る</a>
+    <a href="manual-best.html?v=1223nav9" class="bottom-link">吉本営業マニュアル＆ベスト企画</a>
+    <a href="buzz100.html?v=1223nav9" class="bottom-link">バズり動画ベスト100</a>
+    <a href="index.html?v=1223nav9" class="bottom-link">TOPへ戻る</a>
   </div>
 
 </div><!-- /page-wrap -->
@@ -771,8 +778,8 @@ header .hbr{padding:8px}
   <div class="ft-inner">
     <p>© 営業-1グランプリ 公式アーカイブ｜BSよしもと</p>
     <div style="display:flex;gap:20px">
-      <a href="index.html">TOP</a>
-      <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+      <a href="index.html?v=1223nav9">TOP</a>
+      <a href="timeline.html?v=1223nav9">シリーズ年表</a>
     </div>
   </div>
 </footer>
