@@ -30,8 +30,8 @@ header .container{display:flex;align-items:center;justify-content:space-between;
 nav{display:flex;align-items:center;gap:18px}
 nav a{color:var(--text-sub);text-decoration:none;font-size:.74rem;font-weight:700;transition:color .3s}nav a:hover{color:var(--red)}
 .ncta{background:var(--red);color:#fff!important;padding:8px 18px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;transition:background .3s!important}.ncta:hover{background:var(--red-dark)!important}
-.nav-diagnosis-button{background:var(--gold-grad);color:#3a2800!important;padding:8px 14px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;white-space:nowrap;box-shadow:0 2px 6px rgba(184,146,46,.35);transition:filter .25s,box-shadow .25s!important}.nav-diagnosis-button:hover{filter:brightness(1.1);box-shadow:0 4px 12px rgba(184,146,46,.45)!important;color:#3a2800!important}
-.mnav .mnav-diagnosis{color:var(--gold-dark);font-weight:700}
+.nav-tour-cta{background:var(--gold-grad);color:#3a2800!important;padding:8px 14px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;white-space:nowrap;box-shadow:0 2px 6px rgba(184,146,46,.35);transition:filter .25s,box-shadow .25s!important}.nav-tour-cta:hover{filter:brightness(1.1);box-shadow:0 4px 12px rgba(184,146,46,.45)!important;color:#3a2800!important}
+.mnav .mnav-tour{color:var(--gold-dark);font-weight:700}
 .hbr{display:none;background:none;border:none;cursor:pointer;padding:6px}.hbr span{display:block;width:22px;height:2px;background:var(--text);margin:5px 0}
 .mnav{display:none;position:fixed;top:68px;left:0;right:0;z-index:999;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);padding:16px 24px;border-bottom:1px solid var(--border)}.mnav.open{display:block}.mnav a{display:block;padding:12px 0;color:var(--text-sub);text-decoration:none;font-size:.85rem;border-bottom:1px solid #eee}
 /* ── ヒーロービジュアル ── */
@@ -113,7 +113,7 @@ nav a{color:var(--text-sub);text-decoration:none;font-size:.74rem;font-weight:70
 #video{background:var(--bg)}.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:40px}.vc{background:var(--white);border-radius:10px;padding:24px;border:1px solid var(--border);transition:transform .3s}.vc:hover{transform:translateY(-3px)}.vc h4{font-size:.9rem;font-weight:700;margin-bottom:6px}.vc p{font-size:.76rem;color:var(--text-sub);line-height:1.7;margin-bottom:10px}.vl{font-size:.72rem;color:var(--red);text-decoration:none;font-weight:700}.vl:hover{text-decoration:underline}
 #faq{background:var(--white)}.fl{margin-top:40px;max-width:760px}.fqi{border-bottom:1px solid var(--border)}.fq{width:100%;background:none;border:none;font-family:var(--font);font-size:.92rem;font-weight:700;text-align:left;padding:20px 0;cursor:pointer;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .3s}.fq:hover{color:var(--red)}.fq::after{content:'+';font-size:1.3rem;color:var(--gold);transition:transform .3s;flex-shrink:0}.fqi.open .fq::after{transform:rotate(45deg)}.fa{max-height:0;overflow:hidden;transition:max-height .4s}.fqi.open .fa{max-height:300px;padding-bottom:20px}.fa p{font-size:.82rem;color:var(--text-sub);line-height:1.9}
 footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;margin-bottom:30px}.ftl{font-family:var(--font-a);font-weight:900;font-size:1rem;color:#fff;margin-bottom:8px}.ftl .g{color:var(--gold-bright)}.ftd{font-size:.7rem;color:#888;max-width:280px;line-height:1.7}.ftk{display:flex;gap:36px}.ftc h4{font-size:.62rem;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}.ftc a{display:block;font-size:.72rem;color:#888;text-decoration:none;margin-bottom:6px;transition:color .3s}.ftc a:hover{color:var(--gold-light)}.ftb{border-top:1px solid #333;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}.ftb p{font-size:.6rem;color:#555}
-@media(max-width:980px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}.video-grid,.manual-lead,.history-wrap,.cta-grid,.champ-grid{grid-template-columns:1fr}.r2c,.split-highlights{grid-template-columns:1fr}.qg{grid-template-columns:repeat(2,minmax(0,1fr))}.ftk{grid-template-columns:1fr;flex-direction:column;gap:20px}}
+@media(max-width:980px){nav a:not(.ncta):not(.nav-tour-cta){display:none}.hbr{display:block}.video-grid,.manual-lead,.history-wrap,.cta-grid,.champ-grid{grid-template-columns:1fr}.r2c,.split-highlights{grid-template-columns:1fr}.qg{grid-template-columns:repeat(2,minmax(0,1fr))}.ftk{grid-template-columns:1fr;flex-direction:column;gap:20px}}
 @media(max-width:640px){.hero-sr{gap:12px}.hero-photo{min-height:460px}.qg{grid-template-columns:1fr}.gg{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.ri{grid-template-columns:36px 1fr auto;gap:10px;padding:12px 10px}.sc{grid-template-columns:1fr}.gi.wide{grid-column:span 1}.hero-note{display:none}}
 /* ── 最新情報カード ── */
 .news-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:20px}
@@ -327,7 +327,7 @@ footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;
 /* 全国ツアー navigation */
 .nav-tour-button{border:1px solid var(--gold);color:var(--gold-dark);padding:7px 12px;border-radius:4px;white-space:nowrap}
 nav a{white-space:nowrap}
-@media(max-width:1180px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}}
+@media(max-width:1180px){nav a:not(.ncta):not(.nav-tour-cta){display:none}.hbr{display:block}}
 .mnav{max-height:calc(100dvh - 68px);overflow-y:auto}
 .home-tour-stage-halo{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#ffd67519,transparent 48%);animation:home-tour-halo-breathe 6s ease-in-out infinite}
 .home-tour-spotlight{position:absolute;top:-35%;width:75%;height:140%;pointer-events:none;background:conic-gradient(from 165deg at 50% 0%,transparent 0deg,#e6bd6014 7deg,#fff5c91c 15deg,transparent 26deg);filter:blur(14px);transform-origin:50% 0%;animation:home-tour-spot-sweep 12s ease-in-out infinite alternate}
@@ -377,7 +377,14 @@ nav a{white-space:nowrap}
 
 </style>
 <meta name="robots" content="noindex,nofollow">
-</head>
+<style>
+.t27{display:grid;grid-template-columns:4fr 5fr;align-items:center;max-width:1180px;margin:auto;gap:24px;text-align:center}
+.t27 img,.t27 iframe{width:100%;display:block;border:none;aspect-ratio:16/9;object-fit:cover}
+.t27 .play{display:grid;place-items:center;position:relative}.t27 .play b{position:absolute;background:#e51b23;color:white;border-radius:13px;padding:7px 23px;font-size:23px}
+.t27 .list27{display:inline-block;border-radius:4px;background:linear-gradient(110deg,#cc9d24,#ffe998,#d3a124);font-size:17px;color:#241b06;padding:13px 36px;font-weight:900}
+.t27 .yt{color:white;display:inline-block;margin-top:10px;font-size:14px;text-decoration:underline}
+@media(max-width:750px){.t27{display:flex;flex-direction:column;gap:16px}.t27>div{width:100%}.t27 img[alt*="ツアー"]{max-width:380px;margin:auto}}
+</style></head>
 <body>
 
 <!-- ローディング演出 ここから -->
@@ -397,14 +404,13 @@ nav a{white-space:nowrap}
     <a href="index.html" class="logo"><img src="" data-candidates="assets/logos/eigyo1_logo.png|assets/logos/eigyo1_logo.jpg|assets/logos/eigyo1_logo.jpeg|assets/logos/eigyo1_logo.webp|営業-1ロゴ透明.png|営業-1ロゴ透明.jpg|営業-1ロゴ透明.jpeg|営業-1ロゴ透明.webp" alt="営業-1グランプリ ロゴ" class="auto-img logo-img" onerror="this.style.display='none'"></a>
     <nav>
       <a href="index.html#lv">最新情報</a>
-      <a href="tour.html" class="nav-tour-button">全国ツアー</a>
       <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
       <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
       <a href="photo-gallery.html">写真館</a>
       <a href="archive-docs.html">資料館</a>
       <a href="goods.html">グッズ</a>
       <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
-      <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="nav-diagnosis-button">営業タイプAI診断</a>
+      <a href="tour.html" class="nav-tour-cta">全国ツアー情報</a>
       <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="ncta">イベント出演依頼</a>
       <button class="hbr" onclick="document.getElementById('mn').classList.toggle('open')" aria-label="メニュー"><span></span><span></span><span></span></button>
     </nav>
@@ -413,14 +419,13 @@ nav a{white-space:nowrap}
 <div class="mnav" id="mn">
   <a href="index.html">TOP</a>
   <a href="index.html#lv">最新情報</a>
-  <a href="tour.html">全国ツアー</a>
   <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
   <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
   <a href="photo-gallery.html">写真館</a>
   <a href="archive-docs.html">資料館</a>
   <a href="goods.html">グッズ</a>
   <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
-  <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="mnav-diagnosis">営業タイプAI診断</a>
+  <a href="tour.html" class="mnav-tour">全国ツアー情報</a>
   <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
 </div>
 <section class="hero hero-visual">
@@ -508,13 +513,9 @@ nav a{white-space:nowrap}
 <a href="goods.html#newera" style="display:grid;grid-template-columns:repeat(4,1fr);background:white;border-radius:8px;overflow:hidden;margin:16px 0"><img src="review26/cap0.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 1"><img src="review26/cap1.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 2"><img src="review26/cap6.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 3"><img src="review26/cap7.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 4"></a>
 <p class="news-special-summary">デザイン：全4種類（各150個製造）<br>販売価格：6,000円（税込）※送料別</p><div class="news-extra-btns"><a class="news-extra-btn" href="goods.html#newera">グッズ →</a><a class="news-extra-btn" href="https://mall.fany.lol/collections/cheekysstore" target="_blank" rel="noopener noreferrer">FANY Mall内「Cheeky’s store」 →</a></div></article>
 
-    <article class="news-extra-card fi">
-      <h3 class="news-extra-title">営業-1グランプリ2026 総決算スペシャル 予告CM</h3>
-      <div class="news-featured-video">
-        <iframe src="https://www.youtube.com/embed/wIpvbv4iqIc" title="営業-1グランプリ2026 総決算スペシャル 予告CM" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-      </div>
-      <a href="https://youtu.be/wIpvbv4iqIc" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで予告CMを見る</a>
-    </article>
+    <article id="national-tour" class="news-extra-card fi" style="scroll-margin-top:90px"><h3 class="news-extra-title">全国ツアー情報</h3><div class="t27"><div><img src="tour2027/logo.webp" alt="営業-1グランプリ 全国ツアー"><a class="list27" href="tour.html">公演情報一覧　›</a></div>
+<div><iframe title="営業-1グランプリ 全国ツアー" src="https://www.youtube.com/embed/T4FOyMXIQw8" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<a class="yt" href="https://youtu.be/T4FOyMXIQw8" target="_blank" rel="noopener">YouTubeで見る ↗</a></div></div></article>
 
     <section class="news-extra-card fi" aria-labelledby="year-end-special-title">
       <h3 id="year-end-special-title" class="news-extra-title">営業-1グランプリ2026 総決算スペシャル<br>～営業＆学園祭 出演回数ランキングTOP10～</h3>
@@ -670,22 +671,7 @@ nav a{white-space:nowrap}
 
   </div>
 </section>
-<section id="national-tour" class="home-tour-section" aria-labelledby="home-tour-heading">
-  <div class="container">
-    <h2 id="home-tour-heading" class="home-tour-heading">全国ツアー</h2>
-    <style>
-.t27{display:grid;grid-template-columns:4fr 5fr;align-items:center;max-width:1180px;margin:auto;gap:24px;text-align:center}
-.t27 img,.t27 iframe{width:100%;display:block;border:none;aspect-ratio:16/9;object-fit:cover}
-.t27 .play{display:grid;place-items:center;position:relative}.play b{position:absolute;background:#e51b23;color:white;border-radius:13px;padding:7px 23px;font-size:23px}
-.t27 .list27{display:inline-block;border-radius:4px;background:linear-gradient(110deg,#cc9d24,#ffe998,#d3a124);font-size:17px;color:#241b06;padding:13px 36px;font-weight:900}
-.t27 .yt{color:white;display:inline-block;margin-top:10px;font-size:14px;text-decoration:underline}
-@media(max-width:750px){.t27{display:flex;flex-direction:column;gap:16px}.t27>div{width:100%}.t27 img[alt*="ツアー"]{max-width:380px;margin:auto}}
-</style><div class="t27"><div><img src="tour2027/logo.webp" alt="営業-1グランプリ 全国ツアー"><a class="list27" href="tour.html">公演情報一覧　›</a></div>
-<div><a class="play" href="https://youtu.be/T4FOyMXIQw8" aria-label="全国ツアー映像をYouTubeで再生"><img src="tour2027/video.jpg" alt=""><b>▶</b></a>
-<a class="yt" href="https://youtu.be/T4FOyMXIQw8">YouTubeで見る ↗</a></div></div>
-<script>if(location.protocol.startsWith('http')){let video=document.createElement('iframe');video.title='営業-1グランプリ 全国ツアー';video.allowFullscreen=true;video.loading='lazy';video.src='https://www.youtube.com/embed/T4FOyMXIQw8';document.querySelector('.t27 .play').replaceWith(video)}</script>
-  </div>
-</section>
+
 <section id="about" class="sp">
   <div class="container">
     <div class="sl fi">ABOUT</div>
