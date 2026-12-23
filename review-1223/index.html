@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>営業-1グランプリ 公式アーカイブ｜BSよしもと</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--bg:#faf9f6;--bg-warm:#f5f2ec;--text:#222;--text-sub:#555;--text-light:#888;--gold:#b8922e;--gold-bright:#d4a72c;--gold-light:#f0d77b;--gold-dark:#8a6d1a;--red:#d72631;--red-dark:#b51d26;--black:#1a1a1a;--border:#e8e4dc;--shadow:rgba(0,0,0,.08);--font:'Noto Sans JP',sans-serif;--font-a:'Zen Kaku Gothic New',sans-serif;--gold-grad:linear-gradient(135deg,#c9a227,#f0d060,#c9a227)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold-light);color:var(--black)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.container{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.sp{padding:clamp(80px,11vw,140px) 0}
+.small{font-size:.76rem;color:var(--text-light)}
+@keyframes gs{0%{background-position:-200% center}100%{background-position:200% center}}
+.gt{background:linear-gradient(105deg,var(--gold-dark) 0%,var(--gold) 20%,var(--gold-light) 40%,#fff8dc 50%,var(--gold-light) 60%,var(--gold) 80%,var(--gold-dark) 100%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:gs 4s linear infinite}
+.gs{background:linear-gradient(135deg,var(--gold-dark),var(--gold-bright),var(--gold-light),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sl{display:inline-block;font-size:.7rem;letter-spacing:.25em;color:var(--gold);font-weight:700;border:1.5px solid var(--gold);padding:4px 14px;margin-bottom:14px}
+.st{font-family:var(--font-a);font-size:clamp(1.8rem,4vw,2.9rem);font-weight:900;line-height:1.3;margin-bottom:14px}
+.ss{font-size:.95rem;color:var(--text-sub);max-width:720px;line-height:1.9}
+.fi{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.fi.v{opacity:1;transform:translateY(0)}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+header .container{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{text-decoration:none;display:flex;align-items:center}.logo-img{width:auto;height:60px;object-fit:contain}
+nav{display:flex;align-items:center;gap:18px}
+nav a{color:var(--text-sub);text-decoration:none;font-size:.74rem;font-weight:700;transition:color .3s}nav a:hover{color:var(--red)}
+.ncta{background:var(--red);color:#fff!important;padding:8px 18px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;transition:background .3s!important}.ncta:hover{background:var(--red-dark)!important}
+.nav-diagnosis-button{background:var(--gold-grad);color:#3a2800!important;padding:8px 14px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;white-space:nowrap;box-shadow:0 2px 6px rgba(184,146,46,.35);transition:filter .25s,box-shadow .25s!important}.nav-diagnosis-button:hover{filter:brightness(1.1);box-shadow:0 4px 12px rgba(184,146,46,.45)!important;color:#3a2800!important}
+.mnav .mnav-diagnosis{color:var(--gold-dark);font-weight:700}
+.hbr{display:none;background:none;border:none;cursor:pointer;padding:6px}.hbr span{display:block;width:22px;height:2px;background:var(--text);margin:5px 0}
+.mnav{display:none;position:fixed;top:68px;left:0;right:0;z-index:999;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);padding:16px 24px;border-bottom:1px solid var(--border)}.mnav.open{display:block}.mnav a{display:block;padding:12px 0;color:var(--text-sub);text-decoration:none;font-size:.85rem;border-bottom:1px solid #eee}
+/* ── ヒーロービジュアル ── */
+.hero{position:relative;width:100%;overflow:hidden;padding-top:68px}
+.hero-bg{display:block;width:100%;height:auto}
+#hero{padding-top:0;margin-top:0;background:var(--white)}
+.hero-visual{position:relative;width:100%;background:linear-gradient(135deg,#e8e0d0,#d4cabb,#c8bfaf)}
+.hero-visual picture{display:block;width:100%;line-height:0}
+.hero-visual img.hero-bg{width:100%;height:auto;display:block}
+@media(max-width:768px){.hero-visual{background:none}}
+.media-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--text-light);font-size:.85rem;padding:24px;text-align:center;background:linear-gradient(135deg,#e8e0d0,#d4cabb,#c8bfaf)}
+.media-fallback .ic{font-size:3rem;margin-bottom:10px;opacity:.5}
+.hero-ov{display:none}
+.hero-note{background:rgba(255,255,255,.84);border:1px solid rgba(184,146,46,.25);border-radius:10px;padding:18px 18px 16px;backdrop-filter:blur(10px);align-self:start}
+.hero-note h3{font-size:.82rem;letter-spacing:.14em;color:var(--gold-dark);margin-bottom:8px}
+.hero-note p{font-size:.8rem;line-height:1.8;color:var(--text-sub)}
+.hero-bar{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;padding:32px clamp(20px,5vw,60px);background:var(--white);border-top:1px solid var(--border)}
+.hero-sr{display:flex;gap:clamp(18px,3vw,42px);flex-wrap:wrap}
+.hs-n{font-family:var(--font-a);font-size:clamp(1.4rem,3vw,2rem);font-weight:900}
+.hs-l{font-size:.66rem;color:var(--text-light);letter-spacing:.06em}
+.hero-ctas{display:flex;gap:10px;flex-wrap:wrap}
+.br{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:12px 28px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-decoration:none;border-radius:4px;transition:all .3s}.br:hover{background:var(--red-dark);transform:translateY(-2px)}
+.bg{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--gold);color:var(--gold-dark);padding:10px 28px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-decoration:none;border-radius:4px;transition:all .3s}.bg:hover{background:var(--gold);color:#fff}
+.qg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:34px;margin-bottom:clamp(32px,5vw,52px)}
+.qc{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:18px 16px 14px;box-shadow:0 4px 16px var(--shadow);transition:box-shadow .25s,transform .25s;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.qc:hover{box-shadow:0 12px 36px rgba(0,0,0,.13);transform:translateY(-3px)}
+.qc-ico{font-size:1.5rem;line-height:1}
+.qc h3{font-size:.82rem;font-weight:900;color:var(--black);line-height:1.4;margin:0}
+.qc-arrow{font-size:.7rem;font-weight:700;color:var(--red);margin-top:auto;padding-top:4px}
+.qc-img{width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:6px;margin-bottom:2px;background:#f5f5f5}
+#lv{background:var(--black);padding:clamp(40px,6vw,80px) 0}
+.video-grid{display:grid;grid-template-columns:minmax(0,1.2fr) 320px;gap:24px;align-items:start}
+.vew{margin-top:30px;position:relative;width:100%;aspect-ratio:16/9;border:3px solid var(--gold);box-shadow:0 0 40px rgba(184,146,46,.25);border-radius:6px;overflow:hidden}
+.vew iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-side{margin-top:30px;background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.16);border-radius:10px;padding:22px}
+.video-side h3{font-size:.86rem;letter-spacing:.14em;color:var(--gold-light);margin-bottom:12px}
+.video-side ul{list-style:none;display:flex;flex-direction:column;gap:12px}.video-side li{padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08)}.video-side li:last-child{border-bottom:none;padding-bottom:0}
+.video-side a{font-size:.8rem;color:#fff;text-decoration:none;font-weight:700}.video-side a:hover{text-decoration:underline}
+.video-side p{font-size:.72rem;color:#bbb;line-height:1.7;margin-top:4px}
+#about{background:var(--white)}
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:40px}
+.ac{background:var(--bg);border-radius:8px;padding:28px 22px;border:1px solid var(--border);transition:transform .3s,box-shadow .3s}.ac:hover{transform:translateY(-4px);box-shadow:0 12px 30px var(--shadow)}
+.ac-n{font-family:var(--font-a);font-size:2rem;font-weight:900;line-height:1;margin-bottom:10px}
+.ac h3{font-size:1rem;font-weight:900;margin-bottom:8px}.ac p{font-size:.8rem;color:var(--text-sub);line-height:1.8}
+.scenebar{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;margin-bottom:24px}.scenebar span{font-size:.72rem;font-weight:700;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid var(--border);color:var(--text-sub)}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.gi{aspect-ratio:4/3;background:#d8d0c4;border-radius:6px;overflow:hidden;position:relative;transition:transform .3s;cursor:pointer}.gi:hover{transform:scale(1.03);z-index:2}
+.gi img{width:100%;height:100%;object-fit:cover}.gi .media-fallback{font-size:.7rem;padding:12px;background:#ddd5c9}
+.gi.tall{grid-row:span 2;aspect-ratio:auto}.gi.wide{grid-column:span 2}
+.gnote{margin-top:18px;font-size:.74rem;color:var(--text-light)}
+#timeline{background:var(--white)}
+.tt{margin-top:40px;position:relative}.tt::before{content:'';position:absolute;left:20px;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,var(--gold),var(--gold-light),var(--gold));border-radius:3px}
+.ti{display:grid;grid-template-columns:40px 1fr;gap:24px;margin-bottom:32px}.td{width:14px;height:14px;background:var(--gold-bright);border:3px solid var(--white);border-radius:50%;justify-self:center;margin-top:6px;box-shadow:0 0 0 3px var(--gold-bright),0 0 12px rgba(184,146,46,.3);z-index:1}
+.tc{background:var(--bg);border-radius:10px;padding:28px;border:1px solid var(--border);transition:transform .3s}.tc:hover{transform:translateX(4px)}
+.ty{font-family:var(--font-a);font-size:1.5rem;font-weight:900}.te{font-weight:700;font-size:.95rem;margin-bottom:8px}
+.tm,.tw{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.tm span{font-size:.68rem;color:var(--text-sub);background:var(--white);padding:3px 10px;border-radius:20px;border:1px solid var(--border)}
+.wb{font-size:.72rem;font-weight:700;padding:5px 14px;border-radius:4px}.wb.we{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--black)}.wb.wg{background:var(--red);color:#fff}
+.tde{font-size:.82rem;color:var(--text-sub);line-height:1.8}.th{margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}.th h4{font-size:.68rem;color:var(--gold-dark);letter-spacing:.15em;margin-bottom:6px}.th p{font-size:.78rem;color:var(--text-sub);line-height:1.8}
+.cb{margin-top:30px;background:linear-gradient(135deg,#1a1a1a,#2a2520,#1a1a1a);border-radius:12px;padding:40px;color:#fff;position:relative;overflow:hidden;border:2px solid var(--gold)}
+.cb::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(212,167,44,.15),transparent 60%)}
+.champ-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:center}
+.cbl{font-size:.65rem;letter-spacing:.3em;color:var(--gold-light);margin-bottom:8px}.cbn{font-family:var(--font-a);font-size:clamp(2rem,5vw,3.5rem);font-weight:900;line-height:1.15}.cbd{font-size:.85rem;color:#ccc;margin-top:8px;max-width:600px;line-height:1.8}.cbs{margin-top:16px;display:inline-flex;align-items:baseline;gap:8px}.cbs strong{font-family:var(--font-a);font-size:3rem;font-weight:900}.cbs span{font-size:.85rem;color:#aaa}
+.champ-media{aspect-ratio:4/5;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);position:relative}
+.champ-media img{width:100%;height:100%;object-fit:contain;object-position:center center;background:#fff}.champ-media .media-fallback{background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(212,167,44,.08));color:#d9d9d9}
+.split-highlights{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.split-box{background:var(--white);border-radius:10px;padding:20px;border:1px solid var(--border)}.split-box h3{font-size:.92rem;font-weight:900;margin-bottom:4px}.split-box p{font-size:.78rem;color:var(--text-sub);line-height:1.8}
+.rtabs{display:flex;gap:4px;margin-top:30px;margin-bottom:20px;flex-wrap:wrap}.rtab{padding:10px 22px;font-size:.75rem;font-weight:700;background:var(--white);border:1px solid var(--border);color:var(--text-sub);cursor:pointer;border-radius:4px;transition:all .3s;font-family:var(--font)}.rtab.active,.rtab:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.rp{display:none}.rp.active{display:block}.rst{font-family:var(--font-a);font-size:1.2rem;font-weight:900;margin-bottom:4px}.rss{font-size:.72rem;color:var(--text-light);margin-bottom:16px}.rl{list-style:none}
+.ri{display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:16px;padding:14px 16px;border-bottom:1px solid var(--border);transition:background .3s;border-radius:6px}.ri:hover{background:var(--white)}
+.ri.t1{background:linear-gradient(90deg,rgba(212,167,44,.1),transparent);border-left:4px solid var(--gold-bright)}.ri.t2{border-left:4px solid #aaa}.ri.t3{border-left:4px solid #b07540}.rn{font-family:var(--font-a);font-size:1.3rem;font-weight:900;text-align:center}.t1 .rn{color:var(--gold-bright)}.t2 .rn{color:#aaa}.t3 .rn{color:#b07540}
+.rin h4{font-size:.9rem;font-weight:700}.rin .rnt{font-size:.68rem;color:var(--gold-dark);font-weight:700;margin-top:1px}.rc{font-family:var(--font-a);font-size:1.2rem;font-weight:900;color:var(--gold-dark)}.rc small{font-size:.6rem;color:var(--text-light);font-weight:400}.r2c{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:20px}
+.scl{margin-top:40px;display:flex;flex-direction:column;gap:12px}.sc{background:var(--bg);border-radius:10px;padding:28px;border:1px solid var(--border);display:grid;grid-template-columns:90px 1fr;gap:20px;transition:transform .3s}.sc:hover{transform:translateX(4px)}.scb{text-align:center}.scy{font-family:var(--font-a);font-size:.9rem;font-weight:900;color:var(--gold-dark)}.scc{font-size:.58rem;color:var(--text-light);display:block;margin-top:2px}.scbd h3{font-size:1rem;font-weight:900;margin-bottom:8px;line-height:1.5}.scbd p{font-size:.82rem;color:var(--text-sub);line-height:1.9}
+#highlights{background:var(--bg-warm)}
+.hlg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}.hlc{background:var(--white);border-radius:10px;padding:28px;border:1px solid var(--border);transition:transform .3s,box-shadow .3s}.hlc:hover{transform:translateY(-4px);box-shadow:0 16px 40px var(--shadow)}.hlt{font-size:.62rem;color:var(--red);font-weight:700;letter-spacing:.15em;margin-bottom:10px}.hlc h3{font-size:1.05rem;font-weight:900;margin-bottom:8px}.hlc p{font-size:.8rem;color:var(--text-sub);line-height:1.8}
+.manual-lead{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:stretch;margin-top:28px}.manual-media{position:relative;border-radius:12px;overflow:hidden;background:#ddd5c9;min-height:280px}.manual-media img{width:100%;height:100%;object-fit:cover}.manual-copy{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:26px}.manual-copy h3{font-size:1.06rem;font-weight:900;margin-bottom:10px}.manual-copy p{font-size:.84rem;color:var(--text-sub);line-height:1.9}.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}.mc{background:var(--bg);border-radius:10px;padding:28px;border-top:4px solid var(--gold);border-left:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border);transition:transform .3s}.mc:hover{transform:translateY(-4px)}.my{font-family:var(--font-a);font-size:1.8rem;font-weight:900;color:var(--gold-dark);margin-bottom:4px}.me{font-weight:700;margin-bottom:8px;font-size:.9rem}.md{font-size:.8rem;color:var(--text-sub);line-height:1.8}
+#history{background:var(--bg)}
+.history-wrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start}.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:40px}.ec{background:var(--white);border-radius:10px;padding:28px;border:1px solid var(--border);border-bottom:3px solid var(--gold);transition:transform .3s}.ec:hover{transform:translateY(-4px)}.ep{font-size:.65rem;letter-spacing:.15em;color:var(--gold-dark);font-weight:700;margin-bottom:8px}.ec h3{font-size:1.05rem;font-weight:900;margin-bottom:8px}.ec p{font-size:.8rem;color:var(--text-sub);line-height:1.8}.history-side{margin-top:40px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:22px}.history-side h3{font-size:.88rem;letter-spacing:.12em;color:var(--gold-dark);margin-bottom:10px}.history-side p{font-size:.78rem;color:var(--text-sub);line-height:1.85}.history-side a{color:var(--red);font-weight:700;text-decoration:none}.history-side a:hover{text-decoration:underline}
+#cast{background:var(--white)}
+.csg{margin-top:40px}.csgi{margin-bottom:32px}.cgl{font-size:.65rem;letter-spacing:.2em;font-weight:700;color:var(--gold-dark);margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid var(--gold);display:inline-block}.cgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.cc{background:var(--bg);border-radius:10px;padding:20px;display:flex;gap:14px;align-items:flex-start;border:1px solid var(--border);transition:transform .3s}.cc:hover{transform:translateY(-3px)}.ca{width:44px;height:44px;flex-shrink:0;background:linear-gradient(135deg,var(--gold-dark),var(--gold-bright));border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.85rem;color:#fff}.ci h4{font-size:.88rem;font-weight:700}.ci .cr{font-size:.65rem;color:var(--gold-dark);font-weight:700;margin-bottom:4px}.ci p{font-size:.73rem;color:var(--text-sub);line-height:1.7}
+#video{background:var(--bg)}.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:40px}.vc{background:var(--white);border-radius:10px;padding:24px;border:1px solid var(--border);transition:transform .3s}.vc:hover{transform:translateY(-3px)}.vc h4{font-size:.9rem;font-weight:700;margin-bottom:6px}.vc p{font-size:.76rem;color:var(--text-sub);line-height:1.7;margin-bottom:10px}.vl{font-size:.72rem;color:var(--red);text-decoration:none;font-weight:700}.vl:hover{text-decoration:underline}
+#faq{background:var(--white)}.fl{margin-top:40px;max-width:760px}.fqi{border-bottom:1px solid var(--border)}.fq{width:100%;background:none;border:none;font-family:var(--font);font-size:.92rem;font-weight:700;text-align:left;padding:20px 0;cursor:pointer;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .3s}.fq:hover{color:var(--red)}.fq::after{content:'+';font-size:1.3rem;color:var(--gold);transition:transform .3s;flex-shrink:0}.fqi.open .fq::after{transform:rotate(45deg)}.fa{max-height:0;overflow:hidden;transition:max-height .4s}.fqi.open .fa{max-height:300px;padding-bottom:20px}.fa p{font-size:.82rem;color:var(--text-sub);line-height:1.9}
+footer{background:var(--black);color:#ccc;padding:50px 0 24px}.ftt{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;margin-bottom:30px}.ftl{font-family:var(--font-a);font-weight:900;font-size:1rem;color:#fff;margin-bottom:8px}.ftl .g{color:var(--gold-bright)}.ftd{font-size:.7rem;color:#888;max-width:280px;line-height:1.7}.ftk{display:flex;gap:36px}.ftc h4{font-size:.62rem;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}.ftc a{display:block;font-size:.72rem;color:#888;text-decoration:none;margin-bottom:6px;transition:color .3s}.ftc a:hover{color:var(--gold-light)}.ftb{border-top:1px solid #333;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}.ftb p{font-size:.6rem;color:#555}
+@media(max-width:980px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}.video-grid,.manual-lead,.history-wrap,.cta-grid,.champ-grid{grid-template-columns:1fr}.r2c,.split-highlights{grid-template-columns:1fr}.qg{grid-template-columns:repeat(2,minmax(0,1fr))}.ftk{grid-template-columns:1fr;flex-direction:column;gap:20px}}
+@media(max-width:640px){.hero-sr{gap:12px}.hero-photo{min-height:460px}.qg{grid-template-columns:1fr}.gg{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.ri{grid-template-columns:36px 1fr auto;gap:10px;padding:12px 10px}.sc{grid-template-columns:1fr}.gi.wide{grid-column:span 1}.hero-note{display:none}}
+/* ── 最新情報カード ── */
+.news-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:20px}
+.news-info-box{background:rgba(255,255,255,.06);border-radius:8px;padding:16px}
+.news-info-label{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:6px}
+.news-info-val{color:#fff;font-weight:700;font-size:.9rem}
+.news-info-sub{color:#aaa;font-size:.78rem;margin-top:3px}
+.news-cast{border-top:1px solid rgba(255,255,255,.1);margin-top:20px;padding-top:16px}
+/* ── 追加ニュースカード ── */
+.news-extra-card{background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:24px 28px;margin-top:24px;box-sizing:border-box}
+.news-featured-video{width:100%;max-width:720px;margin:16px auto}
+.news-featured-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#111}
+.news-special-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start}
+.news-special-overview img{width:100%;height:auto;border-radius:8px}
+.news-program-image{display:block}
+.news-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news-video-link{display:block;color:#fff;text-decoration:none;font-size:.85rem;font-weight:700}
+.news-video-thumb{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;background:#141414;border-radius:8px}
+.news-video-thumb img{width:100%;height:100%;object-fit:cover}
+.news-video-play{position:absolute;bottom:10px;right:10px;padding:3px 10px;border-radius:4px;background:#202020;color:#fff;font-size:.7rem}
+.news-video-caption{display:block;margin-top:7px;line-height:1.55}
+.news-video-link:hover .news-video-caption{color:var(--gold-light)}
+.news-video-link:focus-visible,.news-program-image:focus-visible,.news-x-live summary:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:480px){.news-video-grid{grid-template-columns:1fr}}
+.news-special-summary{font-size:.9rem;color:#ddd;line-height:1.8}
+.news-special-heading{font-size:.95rem;color:var(--gold-light);margin-bottom:8px}
+.news-special-highlights{color:#ddd;font-size:.87rem;line-height:1.8;padding-left:1.25rem;margin-top:14px}
+.news-special-highlights li+li{margin-top:7px}
+.news-special-quotes,.news-x-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.news-special-quotes > div{display:grid;grid-template-columns:72px minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start;column-gap:12px;padding:14px;background:rgba(255,255,255,.06);border-radius:8px}
+.news-special-quotes img{grid-row:1 / span 2;width:100%;height:auto;border-radius:6px}
+@media(max-width:380px){.news-special-quotes > div{grid-template-columns:54px minmax(0,1fr)}}
+.news-special-quotes h4{font-size:.85rem;color:var(--gold-light);margin-bottom:5px}
+.news-special-quotes blockquote{font-size:.84rem;color:#eee;line-height:1.85}
+.news-x-grid{margin-top:16px;align-items:start}
+.news-x-card{min-width:0}
+.news-x-card > blockquote.twitter-tweet{padding:16px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:#171717;color:#eee}
+.news-x-card blockquote p{margin-bottom:10px;font-size:.9rem}
+.news-x-card blockquote a{color:var(--gold-light);font-size:.8rem}
+.news-x-live{margin-top:16px}
+.news-x-live summary{width:fit-content;cursor:pointer;color:var(--gold-light);font-size:.85rem;font-weight:700}
+.news-x-timeline{max-width:560px;margin-top:12px}
+@media(max-width:640px){.news-special-quotes,.news-x-grid{grid-template-columns:1fr}}
+.news-x-timeline .twitter-timeline{display:block;color:var(--gold-light);overflow-wrap:anywhere}
+@media(max-width:640px){.news-special-overview{grid-template-columns:1fr;gap:12px}}
+.news-extra-tag{font-size:.6rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:10px}
+.news-extra-thumb{width:100%;border-radius:8px;display:block;margin-bottom:16px;max-height:240px;object-fit:cover}
+.news-extra-thumb-contain{width:100%;max-width:560px;height:auto;max-height:420px;border-radius:8px;display:block;margin:0 auto 16px;object-fit:contain;background:#111}
+.news-extra-title{font-family:var(--font-a);font-size:clamp(1rem,2.5vw,1.4rem);font-weight:900;color:#fff;margin-bottom:12px;line-height:1.4}
+.news-sub-block{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;margin-top:14px}
+.news-sub-num{font-size:.72rem;font-weight:700;color:var(--gold-light);margin-bottom:4px}
+.news-sub-title{font-size:.88rem;font-weight:700;color:#fff;margin-bottom:6px;line-height:1.5}
+.news-sub-text{font-size:.8rem;color:#ccc;line-height:1.8;margin-bottom:10px}
+.news-yt-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);color:var(--gold-light);padding:7px 18px;font-size:.75rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
+.news-yt-btn:hover{background:var(--gold);color:var(--black)}
+.news-extra-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.news-extra-btn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--gold);color:var(--gold-light);padding:7px 16px;font-size:.75rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
+.news-extra-btn:hover{background:var(--gold);color:var(--black)}
+.news-extra-btn.is-disabled{border-color:#555;color:#666;pointer-events:none;opacity:.55;cursor:not-allowed}
+@media(max-width:640px){.news-extra-card{padding:20px 18px}}
+/* ── コメントアコーディオン ── */
+/* ── 書籍化ブロック ── */
+.book-block{background:rgba(255,255,255,.06);border:1px solid rgba(240,215,123,.2);border-radius:12px;padding:28px;margin-top:32px}
+.book-inner{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:start;margin-top:16px}
+.book-img{width:100%;border-radius:8px;object-fit:contain;background:#fff;padding:4px}
+.book-title{font-family:var(--font-a);font-size:1.15rem;font-weight:900;color:#fff;line-height:1.5;margin-bottom:6px}
+.book-sub{font-size:.82rem;color:var(--gold-light);margin-bottom:14px}
+.book-meta{font-size:.76rem;color:#aaa;line-height:2}
+.book-reserve{font-size:.8rem;color:var(--red);font-weight:700;margin-top:10px}
+.book-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.book-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);color:var(--gold-light);padding:8px 20px;font-size:.76rem;font-weight:700;border-radius:4px;text-decoration:none;transition:all .3s}
+.book-btn:hover{background:var(--gold);color:var(--black)}
+@media(max-width:640px){.book-inner{grid-template-columns:1fr}}
+/* ── UIアニメーション ── */
+.card img,.video-card img{transition:transform .35s ease}
+.card:hover img,.video-card:hover img{transform:scale(1.04)}
+.btn,a.button{transition:all .2s ease}
+.btn:hover,a.button:hover{opacity:.9;transform:translateY(-1px)}
+.btn:active,a.button:active,.br:active,.bg:active,.bottom-link:active,.pg-tab:active,.ytab:active{transform:translateY(1px)!important;opacity:.9!important}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.fade-in.show{opacity:1;transform:translateY(0)}
+@media(hover:none){.card:hover img,.video-card:hover img{transform:none}}
+
+/* ── ローディング演出 ── */
+#ld-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.85);backdrop-filter:blur(6px) brightness(.75);-webkit-backdrop-filter:blur(6px) brightness(.75);display:flex;align-items:center;justify-content:center;padding:clamp(20px,5vw,60px);pointer-events:none;opacity:0}
+#ld-overlay.ld-gone{display:none}
+#ld-overlay::before{content:'';position:absolute;inset:0;z-index:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.1) 2px,rgba(0,0,0,.1) 4px);pointer-events:none}
+#ld-overlay::after{content:'';position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.72) 100%);pointer-events:none}
+.ld-rays{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0}
+.ld-flash{position:absolute;inset:0;z-index:10;pointer-events:none;opacity:0}
+.ld-inner{text-align:center;position:relative;z-index:2;max-width:600px;width:100%;animation:ldFlicker 4s ease-in-out infinite}
+.ld-title{font-family:var(--font-a);font-size:clamp(.85rem,2.2vw,1.1rem);color:#999;font-weight:700;letter-spacing:.12em;margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid rgba(200,149,30,.2)}
+.ld-num{font-family:var(--font-a);font-size:clamp(3.8rem,13vw,7.5rem);font-weight:900;line-height:1;margin-bottom:22px;min-height:1.1em;color:#c8951e;text-shadow:0 0 24px rgba(200,149,30,.4),0 0 60px rgba(200,149,30,.15)}
+.ld-rule{font-family:var(--font-a);font-size:clamp(1.2rem,4vw,2rem);font-weight:900;color:#f2f2f2;line-height:1.5;min-height:1.7em;letter-spacing:.02em}
+.ld-cur{color:#c8951e;font-weight:300;margin-left:1px;animation:ldCurBlink .55s step-end infinite}
+.ld-cur.ld-done{visibility:hidden}
+@keyframes ldCurBlink{0%,100%{opacity:1}50%{opacity:0}}
+@media(max-width:480px){.ld-rule{font-size:clamp(1rem,4vw,1.5rem)}.ld-num{font-size:clamp(3rem,13vw,5rem)}}
+@keyframes ldFlicker{0%,100%{opacity:1}91%{opacity:1}92%{opacity:.86}93%{opacity:1}97%{opacity:.92}98%{opacity:1}}
+/* 共通: シェイク・光線回転 */
+@keyframes ldShake{0%,100%{transform:translate(0,0)}10%{transform:translate(-11px,4px)}20%{transform:translate(13px,-5px)}30%{transform:translate(-15px,3px)}40%{transform:translate(15px,-3px)}50%{transform:translate(-9px,4px)}60%{transform:translate(11px,-3px)}70%{transform:translate(-7px,2px)}80%{transform:translate(7px,-1px)}90%{transform:translate(-3px,1px)}}
+.ld-inner.ld-shaking{animation:ldShake .5s ease-in-out,ldFlicker 4s ease-in-out .5s infinite}
+@keyframes ldRayRot{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+/* ════════════════════════════════════
+   pattern-1: RAINBOW (#01)
+════════════════════════════════════ */
+@keyframes ldRainbow{
+  0%  {color:#ff4040;text-shadow:0 0 50px #ff0000,0 0 100px rgba(255,0,0,.6),0 0 200px rgba(255,0,0,.3)}
+  14% {color:#ff8800;text-shadow:0 0 50px #ff8800,0 0 100px rgba(255,136,0,.6),0 0 200px rgba(255,136,0,.3)}
+  28% {color:#ffee00;text-shadow:0 0 50px #ffee00,0 0 100px rgba(255,238,0,.6),0 0 200px rgba(255,238,0,.3)}
+  42% {color:#44ff66;text-shadow:0 0 50px #44ff66,0 0 100px rgba(68,255,102,.6),0 0 200px rgba(68,255,102,.3)}
+  57% {color:#44aaff;text-shadow:0 0 50px #44aaff,0 0 100px rgba(68,170,255,.6),0 0 200px rgba(68,170,255,.3)}
+  71% {color:#cc44ff;text-shadow:0 0 50px #cc44ff,0 0 100px rgba(204,68,255,.6),0 0 200px rgba(204,68,255,.3)}
+  85% {color:#ff44bb;text-shadow:0 0 50px #ff44bb,0 0 100px rgba(255,68,187,.6),0 0 200px rgba(255,68,187,.3)}
+  100%{color:#ff4040;text-shadow:0 0 50px #ff0000,0 0 100px rgba(255,0,0,.6),0 0 200px rgba(255,0,0,.3)}
+}
+@keyframes ldRainbowBg{
+  0%  {background:rgba(8,0,2,.97)} 14%{background:rgba(8,4,0,.97)}
+  28% {background:rgba(5,5,0,.97)} 42%{background:rgba(0,8,1,.97)}
+  57% {background:rgba(0,3,8,.97)} 71%{background:rgba(4,0,8,.97)}
+  85% {background:rgba(8,0,4,.97)} 100%{background:rgba(8,0,2,.97)}
+}
+#ld-overlay.pattern-1{animation:ldRainbowBg 3s linear infinite}
+#ld-overlay.pattern-1 .ld-rays{
+  opacity:1;animation:ldRayRot 2s linear infinite;
+  background:conic-gradient(from 0deg,
+    rgba(255,0,0,.16) 0deg,transparent 22deg,
+    rgba(255,140,0,.14) 60deg,transparent 82deg,
+    rgba(255,255,0,.16) 120deg,transparent 142deg,
+    rgba(0,255,80,.14) 180deg,transparent 202deg,
+    rgba(0,120,255,.16) 240deg,transparent 262deg,
+    rgba(160,0,255,.14) 300deg,transparent 322deg,
+    rgba(255,0,0,.16) 360deg);
+}
+#ld-overlay.pattern-1 .ld-title{animation:ldRainbow 1.8s linear infinite;border-bottom-color:rgba(255,100,100,.5);letter-spacing:.16em}
+#ld-overlay.pattern-1 .ld-num{animation:ldRainbow 1.2s linear infinite}
+#ld-overlay.pattern-1 .ld-rule{animation:ldRainbow 2.4s linear infinite}
+#ld-overlay.pattern-1 .ld-cur{animation:ldCurBlink .55s step-end infinite,ldRainbow 1.2s linear infinite}
+
+/* ════════════════════════════════════
+   pattern-2: RED (#02)
+════════════════════════════════════ */
+@keyframes ldRedGlow{
+  0%,100%{color:#ff3030;text-shadow:0 0 50px #ff0000,0 0 100px rgba(255,0,0,.7),0 0 200px rgba(255,0,0,.4)}
+  50%{color:#ff6060;text-shadow:0 0 80px #ff2020,0 0 160px rgba(255,20,20,.9),0 0 320px rgba(255,0,0,.6)}
+}
+@keyframes ldRedAlert{0%,42%,58%,100%{opacity:1}48%,52%{opacity:.12}}
+@keyframes ldRedBgPulse{0%,100%{background:rgba(10,0,0,.95)}40%{background:rgba(55,0,0,.92)}}
+#ld-overlay.pattern-2{animation:ldRedBgPulse 1.6s ease-in-out infinite}
+#ld-overlay.pattern-2 .ld-rays{
+  opacity:.7;animation:ldRayRot 3.2s linear infinite;
+  background:conic-gradient(from 0deg,
+    rgba(255,0,0,.15) 0deg,transparent 22deg,
+    rgba(200,0,0,.10) 60deg,transparent 82deg,
+    rgba(255,30,0,.13) 120deg,transparent 142deg,
+    rgba(180,0,0,.10) 180deg,transparent 202deg,
+    rgba(255,0,0,.15) 240deg,transparent 262deg,
+    rgba(200,0,0,.10) 300deg,transparent 322deg,
+    rgba(255,0,0,.15) 360deg);
+}
+#ld-overlay.pattern-2 .ld-title{color:#ff3030;border-bottom-color:rgba(255,0,0,.5);text-shadow:0 0 16px rgba(255,0,0,.8);animation:ldRedAlert 1s ease-in-out infinite;letter-spacing:.14em}
+#ld-overlay.pattern-2 .ld-num{animation:ldRedGlow .9s ease-in-out infinite}
+#ld-overlay.pattern-2 .ld-rule{color:#ff8888;text-shadow:0 0 10px rgba(255,40,40,.5)}
+#ld-overlay.pattern-2 .ld-cur{color:#ff3030;animation:ldCurBlink .4s step-end infinite}
+
+/* ════════════════════════════════════
+   pattern-3: GREEN (#03)
+════════════════════════════════════ */
+@keyframes ldGreenGlow{
+  0%,100%{color:#00ff44;text-shadow:0 0 40px #00ff44,0 0 80px rgba(0,255,68,.7),0 0 160px rgba(0,255,68,.4)}
+  50%{color:#44ffaa;text-shadow:0 0 70px #00ff88,0 0 140px rgba(0,255,100,.9),0 0 280px rgba(0,255,80,.6)}
+}
+#ld-overlay.pattern-3{background:rgba(0,6,0,.97)}
+#ld-overlay.pattern-3 .ld-rays{
+  opacity:.5;animation:ldRayRot 4s linear infinite;
+  background:conic-gradient(from 0deg,
+    rgba(0,255,60,.13) 0deg,transparent 22deg,
+    rgba(0,180,40,.09) 60deg,transparent 82deg,
+    rgba(0,255,80,.13) 120deg,transparent 142deg,
+    rgba(0,160,40,.09) 180deg,transparent 202deg,
+    rgba(0,255,60,.13) 240deg,transparent 262deg,
+    rgba(0,180,40,.09) 300deg,transparent 322deg,
+    rgba(0,255,60,.13) 360deg);
+}
+#ld-overlay.pattern-3 .ld-title{color:#00ff44;border-bottom-color:rgba(0,255,60,.4);text-shadow:0 0 14px rgba(0,255,60,.7)}
+#ld-overlay.pattern-3 .ld-num{animation:ldGreenGlow 1s ease-in-out infinite}
+#ld-overlay.pattern-3 .ld-rule{color:#88ffaa;text-shadow:0 0 8px rgba(0,200,60,.5)}
+#ld-overlay.pattern-3 .ld-cur{color:#00ff44}
+
+/* ════════════════════════════════════
+   pattern-4,5: YELLOW (#04, #05)
+════════════════════════════════════ */
+@keyframes ldYellowGlow{
+  0%,100%{color:#ffcc00;text-shadow:0 0 32px rgba(255,210,0,.7),0 0 64px rgba(255,190,0,.4)}
+  50%{color:#ffdd44;text-shadow:0 0 50px rgba(255,220,0,.9),0 0 100px rgba(255,200,0,.6)}
+}
+#ld-overlay.pattern-4 .ld-title,#ld-overlay.pattern-5 .ld-title{color:#ffdd00;border-bottom-color:rgba(255,210,0,.4);text-shadow:0 0 10px rgba(255,200,0,.5)}
+#ld-overlay.pattern-4 .ld-num,#ld-overlay.pattern-5 .ld-num{animation:ldYellowGlow 1.2s ease-in-out infinite}
+#ld-overlay.pattern-4 .ld-rule,#ld-overlay.pattern-5 .ld-rule{color:#fff0aa;text-shadow:0 0 6px rgba(255,200,0,.3)}
+#ld-overlay.pattern-4 .ld-cur,#ld-overlay.pattern-5 .ld-cur{color:#ffcc00}
+
+/* ════════════════════════════════════
+   pattern-6〜10: WHITE (#06〜#10)
+════════════════════════════════════ */
+#ld-overlay.pattern-6 .ld-title,#ld-overlay.pattern-7 .ld-title,#ld-overlay.pattern-8 .ld-title,#ld-overlay.pattern-9 .ld-title,#ld-overlay.pattern-10 .ld-title{color:#cccccc;border-bottom-color:rgba(200,200,200,.25)}
+#ld-overlay.pattern-6 .ld-num,#ld-overlay.pattern-7 .ld-num,#ld-overlay.pattern-8 .ld-num,#ld-overlay.pattern-9 .ld-num,#ld-overlay.pattern-10 .ld-num{color:#e8e8e8;text-shadow:0 0 14px rgba(255,255,255,.25),0 0 28px rgba(255,255,255,.1)}
+#ld-overlay.pattern-6 .ld-rule,#ld-overlay.pattern-7 .ld-rule,#ld-overlay.pattern-8 .ld-rule,#ld-overlay.pattern-9 .ld-rule,#ld-overlay.pattern-10 .ld-rule{color:#e0e0e0}
+#ld-overlay.pattern-6 .ld-cur,#ld-overlay.pattern-7 .ld-cur,#ld-overlay.pattern-8 .ld-cur,#ld-overlay.pattern-9 .ld-cur,#ld-overlay.pattern-10 .ld-cur{color:#cccccc}
+
+/* 全国ツアー navigation */
+.nav-tour-button{border:1px solid var(--gold);color:var(--gold-dark);padding:7px 12px;border-radius:4px;white-space:nowrap}
+nav a{white-space:nowrap}
+@media(max-width:1180px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}}
+.mnav{max-height:calc(100dvh - 68px);overflow-y:auto}
+.home-tour-stage-halo{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#ffd67519,transparent 48%);animation:home-tour-halo-breathe 6s ease-in-out infinite}
+.home-tour-spotlight{position:absolute;top:-35%;width:75%;height:140%;pointer-events:none;background:conic-gradient(from 165deg at 50% 0%,transparent 0deg,#e6bd6014 7deg,#fff5c91c 15deg,transparent 26deg);filter:blur(14px);transform-origin:50% 0%;animation:home-tour-spot-sweep 12s ease-in-out infinite alternate}
+.home-tour-spotlight.left{left:-15%;transform:rotate(-24deg)}
+.home-tour-spotlight.right{right:-15%;animation-delay:-6s;animation-direction:alternate-reverse}
+.home-tour-stage-frame{position:absolute;inset:100px clamp(18px,4vw,56px) 32px;pointer-events:none;border:1px solid #d5ac4e24;border-radius:2px}
+.home-tour-stage-frame::before,.home-tour-stage-frame::after{content:'';position:absolute;width:40px;height:40px;border-color:#e8c87588;border-style:solid}
+.home-tour-stage-frame::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+.home-tour-stage-frame::after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}
+.home-tour-title-scene{position:relative;z-index:2;width:min(100%,1100px);padding:80px 0;animation:home-tour-premiere-reveal 1.8s cubic-bezier(.16,1,.3,1) both}
+.home-tour-title-scene::before{content:'';position:absolute;left:12%;right:12%;top:50%;height:1px;background:linear-gradient(90deg,transparent,#ffe69b99,transparent);box-shadow:0 0 50px 14px #e8b84119;transform:translateY(48px)}
+.home-tour-title{position:relative;font-family:var(--font-a);font-size:clamp(3rem,8.2vw,7.5rem);font-weight:900;line-height:1.18;letter-spacing:-.025em;color:#e7c462;filter:drop-shadow(0 5px 0 #705018) drop-shadow(0 10px 12px #000b);animation:home-tour-title-float 7s ease-in-out 1.8s infinite}
+.home-tour-gold-word{display:inline-block;position:relative;background:linear-gradient(115deg,#9a671d 0%,#eac975 12%,#fff5bf 21%,#c89235 30%,#ffe597 43%,#a77420 49%,#fff6cd 51%,#e8ba51 56%,#bc8229 68%,#fff0ad 82%,#a77520 100%);background-size:250% 100%;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:home-tour-gold-flow 7s ease-in-out infinite}
+.home-tour-gold-word + .home-tour-gold-word{margin-left:.15em;animation-delay:-.25s}
+.home-tour-title-orbit{position:absolute;left:50%;top:50%;width:min(88vw,830px);height:340px;transform:translate(-50%,-50%) rotate(-12deg);border:1px solid #dcb7611f;border-radius:50%;pointer-events:none}
+.home-tour-title-orbit::after{content:'';position:absolute;inset:-1px;border-radius:50%;border-top:1px solid #f8df9c80;transform:rotate(0);animation:home-tour-orbit-turn 16s linear infinite}
+.home-tour-sparkle{position:absolute;z-index:3;width:4px;height:4px;border-radius:50%;background:#fff6cc;box-shadow:0 0 8px 2px #ffe49699,0 0 24px #e7b74277;animation:home-tour-star-breathe 4s ease-in-out infinite;pointer-events:none}
+.home-tour-sparkle::before,.home-tour-sparkle::after{content:'';position:absolute;left:50%;top:50%;background:linear-gradient(transparent,#fff5d3,transparent);transform:translate(-50%,-50%)}
+.home-tour-sparkle::before{width:1px;height:28px}.home-tour-sparkle::after{width:28px;height:1px;background:linear-gradient(90deg,transparent,#fff5d3,transparent)}
+.home-tour-sparkle.one{left:24%;top:35%}.home-tour-sparkle.two{right:18%;top:55%;animation-delay:-1.7s}.home-tour-sparkle.three{left:57%;top:27%;animation-delay:-2.9s}
+.home-tour-particles{position:absolute;inset:68px 0 0;pointer-events:none;overflow:hidden}
+.home-tour-particle{position:absolute;bottom:-20px;left:var(--x);width:var(--size);height:var(--size);background:#edcc7b;border-radius:50%;box-shadow:0 0 9px #ffda8c88;opacity:0;animation:home-tour-gold-rise var(--duration) linear var(--delay) infinite}
+.home-tour-stage-floor{position:absolute;bottom:-10%;left:-25%;width:150%;height:35%;background:radial-gradient(ellipse at 50% 50%,#c1933926,transparent 58%);transform:perspective(400px) rotateX(60deg);pointer-events:none}
+@keyframes home-tour-gold-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes home-tour-premiere-reveal{from{opacity:0;transform:translateY(34px) scale(.92);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes home-tour-title-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes home-tour-halo-breathe{0%,100%{opacity:.55;transform:scale(.98)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes home-tour-spot-sweep{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes home-tour-orbit-turn{to{transform:rotate(360deg)}}
+@keyframes home-tour-star-breathe{0%,100%{opacity:.12;transform:scale(.55)}50%{opacity:1;transform:scale(1.05)}}
+@keyframes home-tour-gold-rise{0%{opacity:0;transform:translate3d(0,0,0)}15%{opacity:var(--opacity)}85%{opacity:var(--opacity)}100%{opacity:0;transform:translate3d(var(--drift),-95svh,0)}}
+@media(max-width:640px){.home-tour-stage{padding:116px 28px 68px}.home-tour-title-scene{padding:80px 0}.home-tour-gold-word{display:block}.home-tour-gold-word + .home-tour-gold-word{margin:0}.home-tour-title-orbit{height:300px;width:110%;transform:translate(-50%,-50%) rotate(-25deg)}.home-tour-title{font-size:clamp(3rem,14vw,5.4rem);line-height:1.16}.home-tour-title-scene::before{transform:translateY(84px)}.home-tour-sparkle.one{left:9%;top:33%}.home-tour-sparkle.two{right:7%;top:65%}.home-tour-sparkle.three{left:75%;top:25%}}
+@media(prefers-reduced-motion:reduce){.home-tour-title-scene,.home-tour-title,.home-tour-gold-word,.home-tour-stage-halo,.home-tour-spotlight,.home-tour-sparkle,.home-tour-title-orbit::after,.home-tour-particle{animation:none}.home-tour-title-scene{opacity:1;transform:none;filter:none}.home-tour-gold-word{background-position:45% 50%}.home-tour-particle{opacity:.25;bottom:var(--rest-y)}}
+
+.home-tour-section{padding:72px 24px;background:#11100e;scroll-margin-top:90px}
+.home-tour-section .container{max-width:1200px;margin:auto}
+.home-tour-heading{font-family:var(--font-a);font-size:clamp(1.65rem,4vw,2.6rem);font-weight:900;color:#f2d889;margin:0 0 24px;letter-spacing:.08em}
+.home-tour-stage{position:relative;isolation:isolate;display:grid;place-items:center;min-height:370px;padding:44px 24px;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#39271799,#12100d 44%,#080807 80%);border:1px solid #b9974055;border-radius:14px;text-decoration:none}
+.home-tour-stage:focus-visible{outline:3px solid #ffe6a2;outline-offset:5px}
+.home-tour-stage .home-tour-stage-frame{inset:18px}
+.home-tour-stage .home-tour-title-scene{padding:60px 0}
+.home-tour-stage .home-tour-title{font-size:clamp(2.7rem,7.5vw,6.5rem);margin:0}
+.home-tour-stage .home-tour-particles{inset:0}
+.home-tour-stage .home-tour-gold-word{display:inline-block}
+.home-tour-stage .home-tour-gold-word + .home-tour-gold-word{margin-left:.15em}
+@media(max-width:640px){.home-tour-section{padding:48px 20px}.home-tour-stage{min-height:300px;padding:32px 16px}.home-tour-stage .home-tour-title{font-size:clamp(2.45rem,11vw,4.5rem)}.home-tour-stage .home-tour-title-orbit{width:120%;height:220px}}
+
+</style>
+<meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+
+<!-- ローディング演出 ここから -->
+<div id="ld-overlay" aria-hidden="true">
+  <div class="ld-rays" id="ldRays"></div>
+  <div class="ld-inner" id="ldInner">
+    <p class="ld-title">吉本営業マニュアルベスト10</p>
+    <p class="ld-num"><span id="ld-t3"></span><span class="ld-cur" id="ld-c3">_</span></p>
+    <p class="ld-rule"><span id="ld-t4"></span><span class="ld-cur" id="ld-c4">_</span></p>
+  </div>
+  <div class="ld-flash" id="ldFlash"></div>
+</div>
+<!-- ローディング演出 ここまで -->
+
+<header>
+  <div class="container">
+    <a href="index.html" class="logo"><img src="" data-candidates="assets/logos/eigyo1_logo.png|assets/logos/eigyo1_logo.jpg|assets/logos/eigyo1_logo.jpeg|assets/logos/eigyo1_logo.webp|営業-1ロゴ透明.png|営業-1ロゴ透明.jpg|営業-1ロゴ透明.jpeg|営業-1ロゴ透明.webp" alt="営業-1グランプリ ロゴ" class="auto-img logo-img" onerror="this.style.display='none'"></a>
+    <nav>
+      <a href="index.html#lv">最新情報</a>
+      <a href="tour.html" class="nav-tour-button">全国ツアー</a>
+      <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
+      <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
+      <a href="photo-gallery.html">写真館</a>
+      <a href="archive-docs.html">資料館</a>
+      <a href="goods.html">グッズ</a>
+      <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+      <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="nav-diagnosis-button">営業タイプAI診断</a>
+      <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="ncta">イベント出演依頼</a>
+      <button class="hbr" onclick="document.getElementById('mn').classList.toggle('open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+<div class="mnav" id="mn">
+  <a href="index.html">TOP</a>
+  <a href="index.html#lv">最新情報</a>
+  <a href="tour.html">全国ツアー</a>
+  <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
+  <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
+  <a href="photo-gallery.html">写真館</a>
+  <a href="archive-docs.html">資料館</a>
+  <a href="goods.html">グッズ</a>
+  <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+  <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="mnav-diagnosis">営業タイプAI診断</a>
+  <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
+</div>
+<section class="hero hero-visual">
+  <div style="position:relative;overflow:hidden"><picture><source media="(max-width:768px)" width="1080" height="1350" srcset="hero/top-sp.webp">
+    <img src="hero/top-98.webp" width="1920" height="1080" class="hero-bg" alt="営業-1グランプリ 出演者集合ビジュアル" fetchpriority="high"></picture>
+    <video id="top-opening" muted playsinline preload="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></video>
+  </div>
+  <script>
+  (function(){
+    const op = document.getElementById('top-opening');
+    const overlay = document.getElementById('ld-overlay');
+    let timer;
+    const finish = () => {
+      clearTimeout(timer);
+      op.pause();
+      op.remove();
+    };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash) {
+      finish();
+      return;
+    }
+    op.muted = true;
+    op.onended = op.onerror = finish;
+    op.preload = 'auto';
+    const phone = matchMedia('(max-width:768px)');
+    phone.addEventListener('change',finish,{once:true});
+    op.poster = phone.matches ? 'hero/intro-sp.webp' : 'hero/intro.webp';
+    op.src = phone.matches ? 'hero/opening-sp.mp4' : 'hero/opening.mp4';
+    function start(){
+      if (!op.isConnected) return;
+      if (document.hidden) {
+        document.addEventListener('visibilitychange', start, {once:true});
+        return;
+      }
+      timer = setTimeout(finish, 12000);
+      op.play().catch(finish);
+    }
+    if (overlay) overlay.addEventListener('manual-finished',start,{once:true});
+    else start();
+  })();
+  </script>
+</section>
+<section id="hero">
+  <div class="hero-bar">
+    <div class="hero-ctas">
+      <a href="https://eigyo1gp.bsy.co.jp/timeline.html" class="br">シリーズ年表を見る →</a>
+      <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="bg">イベント出演依頼へ →</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="qg fi">
+      <a href="https://eigyo1gp.bsy.co.jp/buzz100.html" class="qc">
+        <span class="qc-ico">🎬</span>
+        <h3>番組スタッフが選ぶバズり動画ベスト100</h3>
+        <span class="qc-arrow">見る →</span>
+      </a>
+      <a href="https://eigyo1gp.bsy.co.jp/manual-best.html" class="qc">
+        <span class="qc-ico">📋</span>
+        <h3>吉本営業マニュアルベスト10 &amp; 番組企画ベスト5</h3>
+        <span class="qc-arrow">見る →</span>
+      </a>
+      <a href="photo-gallery.html" class="qc">
+        <span class="qc-ico">📸</span>
+        <h3>営業-1写真館</h3>
+        <span class="qc-arrow">見る →</span>
+      </a>
+      <a href="archive-docs.html" class="qc">
+        <span class="qc-ico">🗂️</span>
+        <h3>営業-1資料館</h3>
+        <span class="qc-arrow">見る →</span>
+      </a>
+      <a href="goods.html" class="qc">
+        <span class="qc-ico">🛍️</span>
+        <h3>番組関連グッズ</h3>
+        <span class="qc-arrow">見る →</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="lv">
+  <div class="container">
+    <div class="sl fi" style="border-color:var(--gold-light);color:var(--gold-light)">NEWS</div>
+    <h2 class="st fi" style="color:#fff">最新情報</h2>
+    <article class="news-extra-card fi" id="capnews"><h3 class="news-extra-title">営業-1グランプリ×ニューエラ <span style="white-space:nowrap">コラボキャップ</span></h3>
+<a href="goods.html#newera" style="display:grid;grid-template-columns:repeat(4,1fr);background:white;border-radius:8px;overflow:hidden;margin:16px 0"><img src="review26/cap0.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 1"><img src="review26/cap1.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 2"><img src="review26/cap6.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 3"><img src="review26/cap7.webp" style="width:100%" alt="営業-1グランプリ×ニューエラ コラボキャップ 4"></a>
+<p class="news-special-summary">デザイン：全4種類（各150個製造）<br>販売価格：6,000円（税込）※送料別</p><div class="news-extra-btns"><a class="news-extra-btn" href="goods.html#newera">グッズ →</a><a class="news-extra-btn" href="https://mall.fany.lol/collections/cheekysstore" target="_blank" rel="noopener noreferrer">FANY Mall内「Cheeky’s store」 →</a></div></article>
+
+    <article class="news-extra-card fi">
+      <h3 class="news-extra-title">営業-1グランプリ2026 総決算スペシャル 予告CM</h3>
+      <div class="news-featured-video">
+        <iframe src="https://www.youtube.com/embed/wIpvbv4iqIc" title="営業-1グランプリ2026 総決算スペシャル 予告CM" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <a href="https://youtu.be/wIpvbv4iqIc" target="_blank" rel="noopener noreferrer" class="news-yt-btn">YouTubeで予告CMを見る</a>
+    </article>
+
+    <section class="news-extra-card fi" aria-labelledby="year-end-special-title">
+      <h3 id="year-end-special-title" class="news-extra-title">営業-1グランプリ2026 総決算スペシャル<br>～営業＆学園祭 出演回数ランキングTOP10～</h3>
+      <div class="news-special-overview">
+        <a class="news-program-image" href="https://bsy.co.jp/programs/by0000030319" target="_blank" rel="noopener noreferrer">
+          <img src="https://bsyoshimoto.s3.ap-northeast-1.amazonaws.com/program/vuyKPBhMck7LbrVHpH0CnMoja3YLEy3prIpXU76f.jpg" loading="lazy" alt="営業-1グランプリ2026 総決算スペシャルの番組詳細を見る">
+        </a>
+        <div>
+          <p class="news-special-summary">番組初の3時間特番！ 全国のイベントや学園祭を盛り上げる営業芸人たちの活躍と、その舞台裏に迫ります。</p>
+          <ul class="news-special-highlights">
+            <li><strong>営業・学園祭の出演回数ランキングTOP10</strong>　ジョイマンは営業部門で4連覇なるか。学園祭で最も多く呼ばれた芸人も発表します。</li>
+            <li><strong>吉本芸人の全国勢力図</strong>　芸人目線で全国を分析し、いま営業が盛り上がっている地域を発表します。</li>
+            <li><strong>あなたの知らない営業の世界</strong>　ニッチなジャンルで活躍する芸人たちの営業を紹介します。</li>
+            <li><strong>サバンナ八木の営業マニュアル</strong>　営業の現場で培った知恵や名言が飛び出します。</li>
+          </ul>
+          <div class="news-info-grid">
+            <div class="news-info-box">
+              <div class="news-info-label">放送</div>
+              <p class="news-info-val"><time datetime="2026-12-28T12:00:00+09:00">12月28日（月）12:00</time>～15:00</p>
+              <p class="news-info-sub">BSよしもと（BS265ch・無料放送）</p>
+            </div>
+            <div class="news-info-box">
+              <div class="news-info-label">YouTube完全版</div>
+              <p class="news-info-val"><time datetime="2026-12-28T15:00:00+09:00">12月28日（月）15:00</time>～</p>
+              <p class="news-info-sub">放送に収まりきらなかったシーンも含めてプレミア配信</p>
+            </div>
+          </div>
+          <div class="news-extra-btns">
+            <a href="https://bsy.co.jp/programs/by0000030319" target="_blank" rel="noopener noreferrer" class="news-extra-btn">番組詳細・出演者</a>
+            <a href="https://www.youtube.com/@bsyoshimoto" target="_blank" rel="noopener noreferrer" class="news-extra-btn">BSよしもと公式YouTube</a>
+            <a href="https://tver.jp/" target="_blank" rel="noopener noreferrer" class="news-extra-btn">TVer</a>
+            <a href="https://prtimes.jp/main/html/rd/p/000005458.000029501.html" target="_blank" rel="noopener noreferrer" class="news-extra-btn">プレスリリース</a>
+          </div>
+        </div>
+      </div>
+      <div class="news-cast">
+        <h4 class="news-special-heading">出演者</h4>
+        <p class="news-special-summary">MC　サバンナ高橋</p>
+        <p class="news-special-summary">ひな壇　サバンナ八木、かつみ♡さゆり、トータルテンボス、とにかく明るい安村、平成ノブシコブシ、藤崎マーケット、ガクテンソク、ジャングルポケット、ツートライブ、鬼越トマホーク、コロコロチキチキペッパーズ、豪快キャプテン、ダブルヒガシ ほか</p>
+      </div>
+    </section>
+
+    <section class="news-extra-card fi" aria-labelledby="year-end-comments-title">
+      <h3 id="year-end-comments-title" class="news-extra-title">出演者コメント</h3>
+      <div class="news-special-quotes">
+        <div>
+          <img src="https://prcdn.freetls.fastly.net/release_image/29501/5458/29501-5458-f7a1585d561b9e6bad4bfbddbf642910-400x400.jpg" width="400" height="400" loading="lazy" alt="">
+          <h4>八木 真澄</h4>
+          <blockquote>いよいよ営業-1グランプリの季節がやってきました<br>営業マニュアル、枯れたかなと思いきや<br>まだ、泉湧いてました<br>年末年始、こたつでミカンを食べながら見て欲しいです<br>見てくれたら、ウレシイタケー！</blockquote>
+        </div>
+        <div>
+          <img src="https://prcdn.freetls.fastly.net/release_image/29501/5458/29501-5458-b184bd2d520606990684713fbc967824-400x400.jpg" width="400" height="400" loading="lazy" alt="">
+          <h4>高橋 茂雄</h4>
+          <blockquote>一年の総決算です！<br>何が飛び出すのか！？<br>一体誰がグランプリに輝くのか！？<br>想像を絶する面白番組になることでしょう！<br>そして、吉本果汁が強すぎてみなさん胸焼けおこさないようにご注意しながら楽しみに待っていてください！！</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-extra-card fi" aria-labelledby="spinoff-title">
+      <h3 id="spinoff-title" class="news-extra-title">営業-1グランプリ番外編 3作品情報</h3>
+
+      <article class="news-sub-block">
+        <h4 class="news-sub-title">中川家✕サバンナ＋おたけの鉄板トーク in もんじゃ竹の子二号店</h4>
+        <div class="news-video-grid">
+          <a class="news-video-link" href="https://youtu.be/n-TCpMxafQ8" target="_blank" rel="noopener noreferrer" aria-label="中川家✕サバンナ＋おたけの鉄板トーク 前半戦 完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/n-TCpMxafQ8/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">前半戦 完全版</span>
+          </a>
+          <a class="news-video-link" href="https://youtu.be/Pg7KavPngJE" target="_blank" rel="noopener noreferrer" aria-label="中川家✕サバンナ＋おたけの鉄板トーク 後半戦 完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/Pg7KavPngJE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">後半戦 完全版</span>
+          </a>
+        </div>
+      </article>
+
+      <div class="news-sub-block news-video-grid">
+          <a class="news-video-link" href="https://youtu.be/TjQ0oIcKspc" target="_blank" rel="noopener noreferrer" aria-label="ジョイマン3連覇ご褒美特番〜なんだこいつら密着SP〜をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/TjQ0oIcKspc/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">ジョイマン3連覇ご褒美特番〜なんだこいつら密着SP〜</span>
+          </a>
+          <a class="news-video-link" href="https://youtu.be/klrBkLWC-sY" target="_blank" rel="noopener noreferrer" aria-label="よしもと競馬倶楽部発足！ 改訂完全版をYouTubeで見る">
+            <span class="news-video-thumb">
+              <img src="https://i.ytimg.com/vi/klrBkLWC-sY/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="">
+              <span class="news-video-play" aria-hidden="true">▶ YouTube</span>
+            </span>
+            <span class="news-video-caption">よしもと競馬倶楽部発足！ 改訂完全版</span>
+          </a>
+      </div>
+    </section>
+
+    <section class="news-extra-card fi" aria-labelledby="official-x-title">
+      <h3 id="official-x-title" class="news-extra-title">Xの番組情報</h3>
+      <div class="news-extra-btns">
+        <a href="https://x.com/eigyo1GP" target="_blank" rel="noopener noreferrer" class="news-extra-btn">公式アカウントを開く</a>
+        <a href="https://x.com/search?q=%23%E5%96%B6%E6%A5%AD1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer" class="news-extra-btn">#営業1グランプリの最新投稿を見る</a>
+      </div>
+      <div class="news-x-grid">
+        <div class="news-x-card">
+          <h4 class="news-special-heading">番組公式の投稿</h4>
+          <blockquote class="twitter-tweet" data-theme="dark" data-lang="ja" data-dnt="true" data-conversation="none">
+            <p lang="ja">【営業1グランプリ2026総決算SP】<br>OA)12/28(月)12:00〜15:00<br>最長オープニング150分収録</p>
+            <a href="https://x.com/eigyo1GP/status/2130349858024542381" target="_blank" rel="noopener noreferrer">営業-1グランプリ【公式】の投稿</a>
+          </blockquote>
+        </div>
+        <div class="news-x-card">
+          <h4 class="news-special-heading">出演者の告知</h4>
+          <blockquote class="twitter-tweet" data-theme="dark" data-lang="ja" data-dnt="true" data-conversation="none">
+            <p lang="ja">1時間出演する予定が10分だけになってしまいました</p>
+            <a href="https://x.com/kumadamasashi/status/2130464544971796936" target="_blank" rel="noopener noreferrer">くまだまさしの総決算SP告知</a>
+          </blockquote>
+        </div>
+      </div>
+      <details class="news-x-live">
+        <summary>番組公式のタイムラインを開く</summary>
+        <div class="news-x-timeline">
+          <a class="twitter-timeline" data-height="480" data-theme="dark" data-lang="ja" data-dnt="true" href="https://x.com/eigyo1GP">公式Xで最新投稿を見る</a>
+        </div>
+      </details>
+    </section>
+
+    <!-- 書籍化情報 -->
+    <div class="book-block fi" id="book-info">
+      <div class="sl" style="border-color:var(--gold-light);color:var(--gold-light);margin-bottom:12px">書籍情報</div>
+      <h3 style="font-family:var(--font-a);font-size:1.3rem;font-weight:900;color:var(--gold-light)">営業-1グランプリからの待望の書籍化！</h3>
+      <div class="book-inner">
+        <img src="images/news/book.jpg" alt="ウケる現場のつくり方" class="book-img" loading="lazy" onerror="this.style.display='none'">
+        <div>
+          <div class="book-title">ウケる現場のつくり方</div>
+          <div class="book-sub">どんなアウェイもホームに変えるサバンナ八木流「コミュ力」の教科書</div>
+          <div class="book-meta">
+            著者：サバンナ八木真澄　営業-1グランプリ製作委員会<br>
+            発売日：2026年7月1日（水）電子書籍同日配信予定<br>
+            定価：1,980円（本体1,800円＋税）<br>
+            発行：KADOKAWA
+          </div>
+          <div class="book-reserve">4月30日（木）11:00～予約受付中！</div>
+          <div class="book-links">
+            <a href="https://www.kadokawa.co.jp/product/322511000524/" target="_blank" rel="noopener" class="book-btn">KADOKAWA →</a>
+            <a href="https://www.amazon.co.jp/dp/4041172292" target="_blank" rel="noopener" class="book-btn">Amazon →</a>
+          </div>
+        </div>
+      </div>
+    </div><!-- /book-block -->
+
+  </div>
+</section>
+<section id="national-tour" class="home-tour-section" aria-labelledby="home-tour-heading">
+  <div class="container">
+    <h2 id="home-tour-heading" class="home-tour-heading">全国ツアー</h2>
+    <style>
+.t27{display:grid;grid-template-columns:4fr 5fr;align-items:center;max-width:1180px;margin:auto;gap:24px;text-align:center}
+.t27 img,.t27 iframe{width:100%;display:block;border:none;aspect-ratio:16/9;object-fit:cover}
+.t27 .play{display:grid;place-items:center;position:relative}.play b{position:absolute;background:#e51b23;color:white;border-radius:13px;padding:7px 23px;font-size:23px}
+.t27 .list27{display:inline-block;border-radius:4px;background:linear-gradient(110deg,#cc9d24,#ffe998,#d3a124);font-size:17px;color:#241b06;padding:13px 36px;font-weight:900}
+.t27 .yt{color:white;display:inline-block;margin-top:10px;font-size:14px;text-decoration:underline}
+@media(max-width:750px){.t27{display:flex;flex-direction:column;gap:16px}.t27>div{width:100%}.t27 img[alt*="ツアー"]{max-width:380px;margin:auto}}
+</style><div class="t27"><div><img src="tour2027/logo.webp" alt="営業-1グランプリ 全国ツアー"><a class="list27" href="tour.html">公演情報一覧　›</a></div>
+<div><a class="play" href="https://youtu.be/T4FOyMXIQw8" aria-label="全国ツアー映像をYouTubeで再生"><img src="tour2027/video.jpg" alt=""><b>▶</b></a>
+<a class="yt" href="https://youtu.be/T4FOyMXIQw8">YouTubeで見る ↗</a></div></div>
+<script>if(location.protocol.startsWith('http')){let video=document.createElement('iframe');video.title='営業-1グランプリ 全国ツアー';video.allowFullscreen=true;video.loading='lazy';video.src='https://www.youtube.com/embed/T4FOyMXIQw8';document.querySelector('.t27 .play').replaceWith(video)}</script>
+  </div>
+</section>
+<section id="about" class="sp">
+  <div class="container">
+    <div class="sl fi">ABOUT</div>
+    <h2 class="st fi"><span class="gs">営業-1グランプリ</span>とは？</h2>
+    <p class="ss fi">「営業」にスポットを当てた年2回の吉本興業リアルドキュメンタリー特番（BSよしもと）。<br>営業現場で起きたハプニングを全公開、年間の営業出演回数ランキングを発表。<br>創業１１０年を超える吉本興業の歴史を芸人目線で斬るなど<br>吉本でしか出来ない企画にこだわります。<br>吉本興業の「今」をお伝えします。<br>このホームページをみれば「営業-１グランプリ」の全てがわかります。</p>
+    <div class="fi" style="margin-top:28px">
+      <a href="https://eigyo1gp.bsy.co.jp/timeline.html" class="br">シリーズ年表を見る →</a>
+    </div>
+  </div>
+</section>
+<section class="event-cta" style="background:#181818;color:#fff;padding:72px 20px;text-align:center;margin:0;width:100%;box-sizing:border-box;">
+  <div class="event-cta-inner" style="max-width:960px;margin:0 auto;background:transparent;">
+    <p class="event-label" style="color:#c9a227;font-size:12px;letter-spacing:0.18em;margin:0 0 16px;font-weight:700;">EVENT BOOKING</p>
+    <h2 style="color:#fff;font-size:32px;line-height:1.5;margin:0 0 24px;">この熱量を、<br>あなたの現場へ。</h2>
+    <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="event-btn" style="display:inline-block;background:#d9272e;color:#fff;text-decoration:none;padding:14px 28px;border-radius:4px;font-weight:700;">吉本興業へのイベント出演依頼はこちら →</a>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="ftt">
+      <div><div class="ftl"><span class="g">営業-1</span>グランプリ</div></div>
+      <div class="ftk">
+        <div class="ftc"><h4>CONTENTS</h4>
+          <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
+          <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
+          <a href="photo-gallery.html">写真館</a>
+          <a href="archive-docs.html">資料館</a>
+          <a href="goods.html">グッズ</a>
+          <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+        </div>
+        <div class="ftc"><h4>LINKS</h4>
+          <a href="https://bsy.co.jp" target="_blank" rel="noopener">BSよしもと</a>
+          <a href="https://www.youtube.com/@bsyoshimoto" target="_blank" rel="noopener">公式YouTube</a>
+          <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
+        </div>
+      </div>
+    </div>
+    <div class="ftb"><p>© BSよしもと 営業-1グランプリ 公式アーカイブ</p><p>本サイトの記載は公開情報に基づきます。</p></div>
+  </div>
+</footer>
+
+<script>
+function tryCandidates(cands, ok, fail){
+  const list = cands.split('|').map(s=>s.trim()).filter(Boolean);
+  let idx = 0;
+  const testNext = ()=>{
+    if(idx >= list.length){ if(fail) fail(); return; }
+    const src = list[idx++];
+    const img = new Image();
+    img.onload = ()=> ok(src);
+    img.onerror = testNext;
+    img.src = src;
+  };
+  testNext();
+}
+
+
+function initAutoImages(){
+  document.querySelectorAll('img.auto-img[data-candidates]').forEach(img=>{
+    const fallback = img.nextElementSibling && img.nextElementSibling.classList.contains('media-fallback') ? img.nextElementSibling : null;
+    tryCandidates(img.dataset.candidates,
+      src=>{ img.src = src; img.style.display = ''; if(fallback) fallback.style.display='none'; },
+      ()=>{ img.style.display='none'; if(fallback) fallback.style.display='flex'; }
+    );
+  });
+}
+
+
+
+const obs=new IntersectionObserver(e=>{
+  e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('v')})
+},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+    document.getElementById('mn').classList.remove('open');
+  });
+});
+
+initAutoImages();
+/* fade-in observer */
+(function(){var fi=document.querySelectorAll('.fade-in');if(!fi.length)return;var o=new IntersectionObserver(function(e){e.forEach(function(n){if(n.isIntersecting)n.target.classList.add('show');});},{threshold:0.1});fi.forEach(function(el){o.observe(el);});})();
+
+/* ── ローディング演出 ── */
+(function(){
+  var ol=document.getElementById('ld-overlay');
+  if(!ol)return;
+  document.body.style.overflow='hidden';
+
+  // 吉本営業マニュアル 10パターン
+  var manuals=[
+    {num:'#01',rule:'「これ、一本前の電車で帰れるんちゃう？」は禁句'},
+    {num:'#02',rule:'空港や駅の集合場所で気配を消さない'},
+    {num:'#03',rule:'楽屋弁当をスタッフに持たせない'},
+    {num:'#04',rule:'演出には逆らわない'},
+    {num:'#05',rule:'東京ではギャグと中学・高校時代の写真を消費させられる'},
+    {num:'#06',rule:'大阪で東京の話をしない'},
+    {num:'#07',rule:'仮押さえはバラすならお早めに！'},
+    {num:'#08',rule:'白＜黄＜緑＜赤＜レインボー 営業の決まり方を知る'},
+    {num:'#09',rule:'吉本湾の仕事を大切にする'},
+    {num:'#10',rule:'吉本を信じましょう'}
+  ];
+
+  // 重み付き確率: #01=0.1 / #02=0.4 / #03=0.6 / #04〜#10=1.0
+  var weights=[0.1,0.4,0.6,1,1,1,1,1,1,1];
+  try { if(sessionStorage.getItem('ldJack')==='1')weights[0]=0; } catch(e) {} // 連続防止
+  var total=weights.reduce(function(s,w){return s+w;},0);
+  var rv=Math.random()*total,picked=weights.length-1;
+  for(var i=0;i<weights.length;i++){rv-=weights[i];if(rv<=0){picked=i;break;}}
+  try { sessionStorage.setItem('ldJack',picked===0?'1':'0'); } catch(e) {}
+
+  var m=manuals[picked];
+
+  // パターンクラス付与 (#01→pattern-1 〜 #10→pattern-10)
+  ol.classList.add('pattern-'+(picked+1));
+
+  // タイミング設定（パターンごとに変化）
+  var numMs   =picked===0?45  :picked===1?70  :picked===2?85  :picked<=4?110 :130;
+  var ruleMs  =picked===0?22  :picked===1?30  :picked===2?35  :picked<=4?40  :40;
+  var ruleWait=picked===0?580 :picked===1?420 :picked===2?300 :picked<=4?200 :200;
+  var holdTime=picked===0?1800:picked===1?1500:picked===2?1300:picked<=4?1100:1000;
+
+  var t3=document.getElementById('ld-t3'),c3=document.getElementById('ld-c3');
+  var t4=document.getElementById('ld-t4'),c4=document.getElementById('ld-c4');
+  var inner=document.getElementById('ldInner')||ol.querySelector('.ld-inner');
+  var flashEl=document.getElementById('ldFlash');
+
+  // フラッシュ発火（#ldFlash div を使った瞬間光）
+  function triggerFlash(r,g,b,a,dur){
+    if(!flashEl)return;
+    flashEl.style.cssText='position:absolute;inset:0;z-index:10;pointer-events:none;background:rgba('+r+','+g+','+b+','+a+');opacity:1;transition:opacity '+(dur||400)+'ms ease-out';
+    void flashEl.offsetWidth;
+    flashEl.style.opacity='0';
+  }
+
+  // フェードイン
+  setTimeout(function(){
+    ol.style.transition='opacity .3s ease';
+    ol.style.opacity='1';
+  },40);
+
+  // タイプシーケンス
+  var seq=[
+    {t:t3,c:c3,str:m.num, ms:numMs,  wait:120},
+    {t:t4,c:c4,str:m.rule,ms:ruleMs, wait:ruleWait}
+  ];
+
+  // 1文字ずつ打ち出す
+  function type(item,cb){
+    var i=0,s=item.str;
+    (function tick(){
+      item.t.textContent=s.slice(0,i);
+      if(i++<s.length){
+        setTimeout(tick,item.ms);
+      } else {
+        item.c.classList.add('ld-done');
+        // #番号打ち終わり → パターン別トリガー
+        if(item.t===t3){
+          if(picked===0){
+            // レインボー: シェイク + 白フラッシュ
+            if(inner){inner.classList.add('ld-shaking');setTimeout(function(){inner.classList.remove('ld-shaking');},540);}
+            triggerFlash(255,255,255,.72,420);
+          } else if(picked===1){
+            // レッド: シェイク + 赤フラッシュ
+            if(inner){inner.classList.add('ld-shaking');setTimeout(function(){inner.classList.remove('ld-shaking');},500);}
+            triggerFlash(255,20,20,.65,380);
+          } else if(picked===2){
+            // グリーン: フラッシュ
+            triggerFlash(0,255,80,.52,360);
+          }
+        }
+        if(cb)cb();
+      }
+    })();
+  }
+
+  // 順番に実行
+  function run(idx){
+    if(idx>=seq.length){
+      // 終了フラッシュ → フェードアウト
+      setTimeout(function(){
+        if(picked===0)      triggerFlash(255,255,255,.88,500);
+        else if(picked===1) triggerFlash(255,20,20,.72,450);
+        else if(picked===2) triggerFlash(0,255,80,.60,400);
+        setTimeout(function(){
+          ol.style.transition='opacity .5s ease';
+          ol.style.opacity='0';
+          setTimeout(function(){
+            ol.classList.add('ld-gone');
+            ol.dispatchEvent(new Event('manual-finished'));
+            document.body.style.overflow='';
+          },550);
+        }, picked<=2?320:0);
+      },holdTime);
+      return;
+    }
+    setTimeout(function(){type(seq[idx],function(){run(idx+1);});},seq[idx].wait);
+  }
+
+  // 画面フェードイン後にタイプ開始
+  setTimeout(function(){run(0);},350);
+})();
+
+</script>
+
+<style>
+.event-cta{display:block!important;width:100%!important;background:#181818!important;color:#fff!important;padding:72px 20px!important;text-align:center!important;box-sizing:border-box!important;margin:0!important}
+.event-cta-inner{max-width:960px!important;margin:0 auto!important;background:transparent!important}
+.event-cta .event-label{color:#c9a227!important;font-size:12px!important;letter-spacing:.18em!important;margin:0 0 16px!important;font-weight:700!important}
+.event-cta h2{color:#fff!important;font-size:32px!important;line-height:1.5!important;margin:0 0 24px!important}
+.event-cta .event-btn{display:inline-block!important;background:#d9272e!important;color:#fff!important;text-decoration:none!important;padding:14px 28px!important;border-radius:4px!important;font-weight:700!important}
+</style>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
+

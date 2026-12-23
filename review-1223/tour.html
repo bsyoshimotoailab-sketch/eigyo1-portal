@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全国ツアー｜営業-1グランプリ 公式アーカイブ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff;--bg:#faf9f6;--bg-warm:#f5f2ec;
+  --text:#222;--text-sub:#555;--text-light:#888;
+  --gold:#b8922e;--gold-light:#f0d77b;--gold-dark:#8a6d1a;
+  --red:#d72631;--red-dark:#b51d26;--black:#1a1a1a;
+  --border:#e8e4dc;--shadow:rgba(0,0,0,.08);
+  --font:'Noto Sans JP',sans-serif;--font-a:'Zen Kaku Gothic New',sans-serif;
+  --gold-grad:linear-gradient(135deg,#c9a227,#f0d060,#c9a227);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+/* ── ヘッダー ── */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.h-inner{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center}
+.logo img{height:52px;width:auto;object-fit:contain}
+nav{display:flex;align-items:center;gap:16px}
+nav a{color:var(--text-sub);font-size:.74rem;font-weight:700;transition:color .3s}
+nav a:hover{color:var(--red)}
+.ncta{background:var(--red);color:#fff!important;padding:8px 18px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;transition:background .3s!important}
+.ncta:hover{background:var(--red-dark)!important}
+.nav-diagnosis-button{background:var(--gold-grad);color:#3a2800!important;padding:8px 14px;font-weight:700!important;font-size:.72rem!important;border-radius:4px;white-space:nowrap;box-shadow:0 2px 6px rgba(184,146,46,.35);transition:filter .25s,box-shadow .25s!important}.nav-diagnosis-button:hover{filter:brightness(1.1);box-shadow:0 4px 12px rgba(184,146,46,.45)!important;color:#3a2800!important}
+.mnav .mnav-diagnosis{color:var(--gold-dark);font-weight:700}
+.hbr{display:none;background:none;border:none;cursor:pointer;padding:6px}
+.hbr span{display:block;width:22px;height:2px;background:var(--text);margin:5px 0}
+.mnav{display:none;position:fixed;top:68px;left:0;right:0;z-index:999;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);padding:16px 24px;border-bottom:1px solid var(--border)}
+.mnav.open{display:block}
+.mnav a{display:block;padding:12px 0;color:var(--text-sub);font-size:.85rem;border-bottom:1px solid #eee}
+
+/* ── パンくず ── */
+.breadcrumb{background:var(--white);border-bottom:1px solid var(--border);padding:10px 0}
+.bc-inner{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bc-inner a,.bc-inner span{font-size:.72rem;color:var(--text-light)}
+.bc-inner a:hover{color:var(--red)}
+.bc-sep{color:#ccc}
+.bc-inner .current{color:var(--text-sub);font-weight:700}
+
+/* ── ページヒーロー ── */
+.page-hero{background:var(--black);padding:clamp(36px,6vw,64px) 0 clamp(28px,5vw,48px)}
+.page-hero-inner{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.page-hero-label{font-size:.64rem;letter-spacing:.24em;color:var(--gold-light);font-weight:700;margin-bottom:12px}
+.page-hero-title{font-family:var(--font-a);font-size:clamp(1.6rem,4vw,2.6rem);font-weight:900;color:var(--white);line-height:1.25;margin-bottom:12px}
+.page-hero-desc{font-size:.88rem;color:#999;max-width:600px;line-height:1.85}
+
+/* ── メイン ── */
+.page-wrap{padding-top:68px}
+.main-area{max-width:1180px;margin:0 auto;padding:clamp(36px,5vw,56px) clamp(16px,4vw,40px) clamp(60px,10vw,100px)}
+
+/* ── セクション見出し ── */
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;padding-bottom:14px;border-bottom:2px solid var(--border)}
+.sec-label{font-family:var(--font-a);font-size:1.6rem;font-weight:900;color:var(--black)}
+.sec-sub{font-size:.8rem;color:var(--text-sub)}
+.sec-count{font-size:.72rem;color:var(--text-light);margin-left:auto;font-weight:700}
+
+/* ── 資料グリッド ── */
+.doc-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+.doc-item{
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:4px;
+  overflow:hidden;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+}
+.doc-item img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:contain;
+  background:#f5f5f5;
+  transition:transform .35s;
+  display:block;
+}
+.doc-item:hover img{transform:scale(1.04)}
+.doc-cap{
+  padding:8px 10px;
+  font-size:.75rem;
+  font-weight:700;
+  color:var(--text-sub);
+  border-top:1px solid var(--border);
+  line-height:1.5;
+  flex:1;
+}
+.doc-year{
+  display:inline-block;
+  font-size:.6rem;
+  font-weight:700;
+  color:var(--gold-dark);
+  background:rgba(184,146,46,.1);
+  border:1px solid rgba(184,146,46,.2);
+  border-radius:3px;
+  padding:1px 6px;
+  margin-right:5px;
+  vertical-align:middle;
+  white-space:nowrap;
+}
+.doc-yt{
+  display:block;
+  text-align:center;
+  font-size:.72rem;
+  font-weight:700;
+  color:var(--red);
+  padding:7px 10px;
+  border-top:1px solid var(--border);
+  background:none;
+  text-decoration:none;
+  transition:background .2s;
+}
+.doc-yt:hover{background:rgba(215,38,49,.06)}
+
+/* ── ライトボックス ── */
+.lb{
+  display:none;
+  position:fixed;inset:0;z-index:2000;
+  background:rgba(0,0,0,.88);
+  align-items:center;justify-content:center;flex-direction:column;
+  gap:16px;
+  padding:24px;
+}
+.lb.open{display:flex}
+.lb img{
+  max-width:min(90vw,960px);
+  max-height:80vh;
+  object-fit:contain;
+  border-radius:4px;
+  box-shadow:0 8px 48px rgba(0,0,0,.6);
+}
+.lb-cap{
+  color:#ddd;
+  font-size:.88rem;
+  text-align:center;
+  max-width:640px;
+}
+.lb-close{
+  position:fixed;top:20px;right:24px;
+  background:none;border:none;color:#fff;font-size:2rem;
+  cursor:pointer;line-height:1;opacity:.7;
+  transition:opacity .2s;
+}
+.lb-close:hover{opacity:1}
+
+/* ── ランキングまとめ ── */
+.rank-year{margin-bottom:40px}
+.rank-year-head{font-family:var(--font-a);font-size:1rem;font-weight:900;color:var(--black);margin-bottom:14px;padding-bottom:8px;border-left:4px solid var(--gold);padding-left:12px}
+
+/* ── 下部導線 ── */
+.bottom-nav{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px) clamp(60px,10vw,90px);display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.bottom-link{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:6px;font-size:.8rem;font-weight:700;border:1.5px solid var(--border);color:var(--text-sub);background:var(--white);transition:all .25s}
+.bottom-link:hover{border-color:var(--text);color:var(--black)}
+
+/* ── フッター ── */
+footer{background:var(--black);color:#888;padding:32px 0}
+.ft-inner{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+footer p{font-size:.68rem}
+footer a{color:#888;transition:color .3s}
+footer a:hover{color:var(--gold-light)}
+
+/* ── フェードイン ── */
+.fi{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.fi.v{opacity:1;transform:translateY(0)}
+
+/* ── レスポンシブ ── */
+@media(max-width:960px){
+  nav a:not(.ncta):not(.nav-diagnosis-button){display:none}
+  .hbr{display:block}
+  .doc-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:540px){
+  .doc-grid{grid-template-columns:1fr}
+}
+/* ── UIアニメーション ── */
+.card img,.video-card img{transition:transform .35s ease}
+.card:hover img,.video-card:hover img{transform:scale(1.04)}
+.btn,a.button{transition:all .2s ease}
+.btn:hover,a.button:hover{opacity:.9;transform:translateY(-1px)}
+.btn:active,a.button:active,.br:active,.bg:active,.bottom-link:active,.pg-tab:active,.ytab:active{transform:translateY(1px)!important;opacity:.9!important}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.fade-in.show{opacity:1;transform:translateY(0)}
+@media(hover:none){.card:hover img,.video-card:hover img{transform:none}}
+
+/* 全国ツアー navigation */
+.nav-tour-button{border:1px solid var(--gold);color:var(--gold-dark);padding:7px 12px;border-radius:4px;white-space:nowrap}
+nav a{white-space:nowrap}
+@media(max-width:1180px){nav a:not(.ncta):not(.nav-diagnosis-button){display:none}.hbr{display:block}}
+.mnav{max-height:calc(100dvh - 68px);overflow-y:auto}
+</style>
+
+</head>
+<body>
+
+<!-- ライトボックス -->
+<header>
+  <div class="h-inner">
+    <a href="index.html" class="logo">
+      <img src="review26/logo.webp" alt="営業-1グランプリ ロゴ" onerror="this.style.display='none'">
+    </a>
+    <nav>
+      <a href="index.html#lv">最新情報</a>
+      <a href="tour.html" class="nav-tour-button">全国ツアー</a>
+      <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
+      <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
+      <a href="photo-gallery.html">写真館</a>
+      <a href="archive-docs.html">資料館</a>
+      <a href="goods.html">グッズ</a>
+      <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+      <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="nav-diagnosis-button">営業タイプAI診断</a>
+      <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="ncta">イベント出演依頼</a>
+      <button class="hbr" onclick="document.getElementById('mn').classList.toggle('open')" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<div class="mnav" id="mn">
+  <a href="index.html">TOP</a>
+  <a href="index.html#lv">最新情報</a>
+  <a href="tour.html">全国ツアー</a>
+  <a href="https://eigyo1gp.bsy.co.jp/buzz100.html">バズり動画100</a>
+  <a href="https://eigyo1gp.bsy.co.jp/manual-best.html">吉本営業マニュアル＆ベスト企画</a>
+  <a href="photo-gallery.html">写真館</a>
+  <a href="archive-docs.html">資料館</a>
+  <a href="goods.html">グッズ</a>
+  <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+  <a href="https://eigyo1gp.bsy.co.jp/diagnosis.html" class="mnav-diagnosis">営業タイプAI診断</a>
+  <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
+</div>
+
+<div class="page-wrap">
+
+  <div class="breadcrumb">
+    <div class="bc-inner">
+      <a href="index.html">TOP</a>
+      <span class="bc-sep">›</span>
+      <span class="current">全国ツアー</span>
+    </div>
+  </div>
+
+  <style>
+#dates{background:radial-gradient(ellipse at top,#4b3821,transparent 55%),#11100e;color:#fff;padding:44px 4vw 80px;line-height:1.75}
+#dates>div{max-width:1160px;margin:auto}
+#dates h1{text-align:center;font-size:clamp(32px,5vw,58px);letter-spacing:.06em;color:#ffe28d;line-height:1.4;font-weight:900}
+#dates h1 small{display:block;font-size:clamp(15px,2vw,21px);letter-spacing:.06em}
+#dates .lead{text-align:center;font-weight:bold;margin:10px 0 38px;letter-spacing:.08em}
+#dates h2{font-size:22px;border-bottom:2px solid #e3bd61;padding-bottom:12px}
+#dates article{background:#fffdf8;color:#222;padding:24px 3%;border-bottom:1px solid #d6c8ac}
+.row27{display:grid;grid-template-columns:22% 29% 1fr;gap:2%;font-size:15px}
+.row27 h3{font-size:23px;line-height:1.45;margin-bottom:5px}.row27 time{font:bold 27px/1.5 Arial,sans-serif}
+.row27 strong,#dates summary,#dates article a{color:#805908;font-weight:bold}#dates summary{cursor:pointer;padding:12px 0 0}#dates article a,#dates aside a{text-decoration:underline}
+#dates details{border-top:1px dotted #cfc5ad;margin-top:15px;font-size:14px}#dates details p{padding-top:10px}
+#dates aside{margin-top:38px;font-size:15px}#dates aside h2,#dates aside b,#dates aside a{color:#ffe295}#dates aside p{margin-top:16px}
+@media(max-width:850px){.row27{display:block}.row27>div+div{margin-top:14px}.row27 time{font-size:23px}.row27 h3{font-size:20px}#dates article{padding:21px 18px}#dates{padding-top:28px}}
+</style><main id="dates"><div><h1><small>営業-1グランプリ2027</small>全国ツアー</h1><p class="lead">営業-1芸人たちが、あなたの街へ</p><h2>公演情報一覧</h2><article><div class="row27"><div><time>2027.3.7（日）</time><br>開場 14:00　開演 15:00<br>終演 16:30</div><div><h3>仙台公演</h3>電力ホール<br><strong>全席指定　前売 5,000円（税込）</strong></div><div><strong>出演者（予定）</strong><br>サバンナ八木真澄（司会）、鬼越トマホーク、コロコロチキチキペッパーズ、しんや、ミサイルマン西代、平成ノブシコブシ、ですよ。、青木マッチョ</div></div><details><summary>仙台公演のお問い合わせ・車いすのご案内</summary><p>公演のお問い合わせ　ミヤギテレビ事業部 <a href="tel:0222157700">022-215-7700</a>（平日10:00〜18:00）<br>車椅子でご来場の方は、ご購入前にミヤギテレビ事業部へご連絡ください。</p></details></article><article><div class="row27"><div><time>2027.4.10（土）</time><br>開場 15:15　開演 16:00</div><div><h3>八王子公演</h3>八王子市南大沢文化会館<br>主ホール<br><strong>全席指定　前売 4,500円（税込）</strong></div><div><strong>出演者（予定）</strong><br>八木真澄（サバンナ）、平成ノブシコブシ、西代洋（ミサイルマン）、ジョイマン、ジャングルポケット、鬼越トマホーク、しんや、青木マッチョ、他</div></div><details><summary>八王子公演のお問い合わせ・車いすのご案内</summary><p>Pコード 547-634　Lコード 35952<br>車いすをご使用の方は、抽選受付期間内に<a href="https://f.msgs.jp/webapp/form/18802_evbb_147/index.do">車いす抽選申込フォーム</a>からお申し込みください。<br>特別な配慮が必要な方は、お申し込み前に<a href="https://f.msgs.jp/webapp/form/18802_evbb_16/index.do">FANYチケットお問合せ窓口</a>へお問い合わせください。</p></details></article><article><div class="row27"><div><time>2027.6.5（土）</time><br>開場 15:15　開演 16:00</div><div><h3>三島公演</h3>三島市民文化会館<br>ゆぅゆぅホール 大ホール<br><strong>全席指定　前売 4,500円（税込）</strong></div><div><strong>出演者（予定）</strong><br>八木真澄（サバンナ）、平成ノブシコブシ、西代洋（ミサイルマン）、とにかく明るい安村、ジョイマン、さこリッチ、鬼越トマホーク、ぬまんづ、しんや、青木マッチョ、他</div></div><details><summary>三島公演のお問い合わせ・車いすのご案内</summary><p>Pコード 547-634　Lコード 35952<br>車いすをご使用の方は、抽選受付期間内に<a href="https://f.msgs.jp/webapp/form/18802_evbb_147/index.do">車いす抽選申込フォーム</a>からお申し込みください。<br>特別な配慮が必要な方は、お申し込み前に<a href="https://f.msgs.jp/webapp/form/18802_evbb_16/index.do">FANYチケットお問合せ窓口</a>へお問い合わせください。</p></details></article><aside><h2>チケット情報</h2><p><b>FANY先行抽選</b><br>2026年12月28日（月）15:00 〜 2027年1月4日（月）11:00<br>お一人様4枚まで／クレジットカード決済のみ<br>当落発表　2027年1月7日（木）18:00</p><p><b>一般発売・発券開始</b><br>2027年1月10日（日）10:00 〜<br>お一人様10枚まで／WEB・ファミリーマート</p><p>5歳以上有料。4歳以下はひざ上のみ無料。お席が必要な場合は有料です。<br>録音・録画・撮影・配信は禁止です。出演者変更に伴う払い戻しはありません。</p><p>FANYチケットお問合せダイヤル　<a href="tel:0570550100">0570-550-100</a>（10:00〜19:00／年中無休）</p></aside></div></main></div><footer>
+  <div class="ft-inner">
+    <p>© 営業-1グランプリ 公式アーカイブ｜BSよしもと</p>
+    <div style="display:flex;gap:20px">
+      <a href="index.html">TOP</a>
+      <a href="https://eigyo1gp.bsy.co.jp/timeline.html">シリーズ年表</a>
+    </div>
+  </div>
+</footer></body>
+</html>
+
