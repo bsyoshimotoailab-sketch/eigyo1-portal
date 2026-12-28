@@ -335,25 +335,42 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
 @media(max-width:1250px){header nav a:not(.ncta):not(.nav-tour-cta):not(.nav-diagnosis-button){display:none}}
 @media(max-width:900px){header nav a.nav-diagnosis-button{display:none}}
 @media(max-width:520px){header nav a.nav-tour-cta{padding:9px 7px;font-size:11px!important}}
-</style></head>
+</style><style>
+#pouch{scroll-margin-top:88px;margin-bottom:52px}
+#pouch .collab-block{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
+#pouch .collab-name span{white-space:nowrap}
+#pouch .watts-sales-info b{font-size:1.3rem}
+#pouch .p-notes{font-size:.78rem;line-height:1.7;color:#555;padding-left:1em;text-indent:-1em}
+.p-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.p-grid button{background:white;border:1px solid var(--border);border-radius:10px;padding:4%;cursor:zoom-in;transition:border-color .2s}
+.p-grid button:hover,.p-grid button:focus-visible{border-color:var(--gold-dark)}
+.p-cut{display:block;width:100%;aspect-ratio:1;background:white url('review26/pouch.webp') no-repeat;background-size:300%;background-position:var(--x) var(--y)}
+.p-tip{font-size:.75rem;text-align:center;color:#666;margin-top:8px}
+#p-zoom{margin:auto;padding:14px;border:none;border-radius:12px;width:min(92vw,460px,80vh);cursor:zoom-out}
+#p-zoom::backdrop{background:#000c}
+#p-zoom button{display:block;margin:4px auto;background:#222;color:white;padding:8px 24px;border:0;border-radius:20px;cursor:pointer}
+@media(max-width:850px){#pouch .collab-block{grid-template-columns:1fr}}
+@media(max-width:540px){.p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
 <body>
 
 <!-- ヘッダー -->
 <header>
   <div class="h-inner">
-    <a href="index.html?v=1228nav" class="logo">
+    <a href="index.html?v=1228pouch" class="logo">
       <img src="review26/logo.webp" alt="営業-1グランプリ ロゴ" onerror="this.style.display='none'">
     </a>
     <nav>
-      <a href="index.html?v=1228nav#lv">最新情報</a>
-      <a href="buzz100.html?v=1228nav">バズり動画100</a>
-      <a href="manual-best.html?v=1228nav">吉本営業マニュアル＆ベスト企画</a>
-      <a href="photo-gallery.html?v=1228nav">写真館</a>
-      <a href="archive-docs.html?v=1228nav">資料館</a>
-      <a href="goods.html?v=1228nav">グッズ</a>
-      <a href="timeline.html?v=1228nav">シリーズ年表</a>
-      <a href="diagnosis.html?v=1228nav" class="nav-diagnosis-button">営業タイプ診断</a>
-      <a href="tour.html?v=1228nav" class="nav-tour-cta">全国ツアー情報</a>
+      <a href="index.html?v=1228pouch#lv">最新情報</a>
+      <a href="buzz100.html?v=1228pouch">バズり動画100</a>
+      <a href="manual-best.html?v=1228pouch">吉本営業マニュアル＆ベスト企画</a>
+      <a href="photo-gallery.html?v=1228pouch">写真館</a>
+      <a href="archive-docs.html?v=1228pouch">資料館</a>
+      <a href="goods.html?v=1228pouch">グッズ</a>
+      <a href="timeline.html?v=1228pouch">シリーズ年表</a>
+      <a href="diagnosis.html?v=1228pouch" class="nav-diagnosis-button">営業タイプ診断</a>
+      <a href="tour.html?v=1228pouch" class="nav-tour-cta">全国ツアー情報</a>
       <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener" class="ncta">イベント出演依頼</a>
       <button class="hbr" onclick="document.getElementById('mn').classList.toggle('open')" aria-label="メニュー">
         <span></span><span></span><span></span>
@@ -362,16 +379,16 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
   </div>
 </header>
 <div class="mnav" id="mn" onclick="if(event.target.closest('a'))this.classList.remove('open')">
-  <a href="index.html?v=1228nav">TOP</a>
-  <a href="index.html?v=1228nav#lv">最新情報</a>
-  <a href="buzz100.html?v=1228nav">バズり動画100</a>
-  <a href="manual-best.html?v=1228nav">吉本営業マニュアル＆ベスト企画</a>
-  <a href="photo-gallery.html?v=1228nav">写真館</a>
-  <a href="archive-docs.html?v=1228nav">資料館</a>
-  <a href="goods.html?v=1228nav">グッズ</a>
-  <a href="timeline.html?v=1228nav">シリーズ年表</a>
-  <a href="diagnosis.html?v=1228nav">営業タイプ診断</a>
-  <a href="tour.html?v=1228nav" class="mnav-tour">全国ツアー情報</a>
+  <a href="index.html?v=1228pouch">TOP</a>
+  <a href="index.html?v=1228pouch#lv">最新情報</a>
+  <a href="buzz100.html?v=1228pouch">バズり動画100</a>
+  <a href="manual-best.html?v=1228pouch">吉本営業マニュアル＆ベスト企画</a>
+  <a href="photo-gallery.html?v=1228pouch">写真館</a>
+  <a href="archive-docs.html?v=1228pouch">資料館</a>
+  <a href="goods.html?v=1228pouch">グッズ</a>
+  <a href="timeline.html?v=1228pouch">シリーズ年表</a>
+  <a href="diagnosis.html?v=1228pouch">営業タイプ診断</a>
+  <a href="tour.html?v=1228pouch" class="mnav-tour">全国ツアー情報</a>
   <a href="https://www.yoshimoto.co.jp/kogyo-eigyo/" target="_blank" rel="noopener">イベント出演依頼</a>
 </div>
 
@@ -389,7 +406,7 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
   <!-- パンくず -->
   <div class="breadcrumb">
     <div class="bc-inner">
-      <a href="index.html?v=1228nav">TOP</a>
+      <a href="index.html?v=1228pouch">TOP</a>
       <span class="bc-sep">›</span>
       <span class="current">グッズ</span>
     </div>
@@ -412,7 +429,38 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
 <div class="watts-sales-info">全4種類（各150個製造）<br>各6,000円（税込）<span>　※送料別</span></div>
 <p class="collab-type">販売先　FANY Mall内「Cheeky’s store」</p><a class="collab-btn" href="https://mall.fany.lol/collections/cheekysstore-eigyo1" target="_blank" rel="noopener noreferrer">FANY Mallで詳細を見る →</a></div>
 <div class="collab-visual" style="display:grid;grid-template-columns:1fr 1fr;padding:0"><button type="button" style="width:100%;display:block;background:white;border:0;cursor:zoom-in;padding:0" onclick="openModal(this.firstChild.src,'営業-1グランプリ×ニューエラ コラボキャップ')"><img style="width:100%;display:block" src="review26/cap0.webp" alt="営業-1グランプリ×ニューエラ コラボキャップ 1"></button><button type="button" style="width:100%;display:block;background:white;border:0;cursor:zoom-in;padding:0" onclick="openModal(this.firstChild.src,'営業-1グランプリ×ニューエラ コラボキャップ')"><img style="width:100%;display:block" src="review26/cap1.webp" alt="営業-1グランプリ×ニューエラ コラボキャップ 2"></button><button type="button" style="width:100%;display:block;background:white;border:0;cursor:zoom-in;padding:0" onclick="openModal(this.firstChild.src,'営業-1グランプリ×ニューエラ コラボキャップ')"><img style="width:100%;display:block" src="review26/cap6.webp" alt="営業-1グランプリ×ニューエラ コラボキャップ 3"></button><button type="button" style="width:100%;display:block;background:white;border:0;cursor:zoom-in;padding:0" onclick="openModal(this.firstChild.src,'営業-1グランプリ×ニューエラ コラボキャップ')"><img style="width:100%;display:block" src="review26/cap7.webp" alt="営業-1グランプリ×ニューエラ コラボキャップ 4"></button></div></div>
-</section><!-- Wattsコラボブロック -->
+</section>
+<section id="pouch" aria-labelledby="p-title">
+<div class="collab-block fi">
+<div class="collab-info">
+<div class="collab-tag">CAPSULE TOY</div>
+<h2 class="collab-name" id="p-title">営業-1グランプリ<wbr><span>名場面ポーチ</span></h2>
+<p class="collab-desc">“営業-1”で生まれた名場面を、そのままポーチに。<br>文具やコスメ、イヤホンなどの小物入れにちょうどいいサイズ。</p>
+<div class="watts-sales-info">1回 税込<b>400円</b>　全6種<br>2027年1月下旬頃より順次展開<br>全国の#C-pla（シープラ）</div>
+<p class="collab-type">商品サイズ　縦100mm × 横145mm</p>
+<p class="p-notes">※カプセルトイのため、種類は選べません。</p>
+<p class="p-notes">※販売開始時期は店舗により異なり、全店舗でのお取り扱いではありません。</p>
+<a class="collab-btn" style="margin-top:14px" href="https://toshin.jpn.com/shop/" target="_blank" rel="noopener noreferrer">#C-plaの店舗を探す ↗</a>
+</div>
+<div><div class="p-grid">
+<button type="button" aria-label="名場面ポーチ　マイクを手にした二人を拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:12.5%;--y:0%"></span></button>
+<button type="button" aria-label="名場面ポーチ　客席から見たステージを拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:87.5%;--y:0%"></span></button>
+<button type="button" aria-label="名場面ポーチ　青空の下の屋外営業を拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:12.5%;--y:50%"></span></button>
+<button type="button" aria-label="名場面ポーチ　舞台裏で待つ二人を拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:87.5%;--y:50%"></span></button>
+<button type="button" aria-label="名場面ポーチ　トロフィーを囲む集合写真を拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:12.5%;--y:100%"></span></button>
+<button type="button" aria-label="名場面ポーチ　夜のステージを拡大" onclick="showPouch(this)"><span class="p-cut" style="--x:87.5%;--y:100%"></span></button>
+</div><p class="p-tip">画像を選ぶと拡大できます</p></div>
+</div>
+<dialog id="p-zoom" aria-label="名場面ポーチの拡大写真" onclick="this.close()"><span></span><button type="button">閉じる</button></dialog>
+</section>
+<script>
+function showPouch(btn){
+ const zoom=document.getElementById('p-zoom');
+ zoom.firstElementChild.replaceWith(btn.firstElementChild.cloneNode(true));
+ zoom.showModal();
+}
+</script>
+<!-- Wattsコラボブロック -->
     <div class="collab-block fi">
       <div class="collab-left">
         <div class="collab-logo">
@@ -769,9 +817,9 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
 
   <!-- 下部導線 -->
   <div class="bottom-nav">
-    <a href="manual-best.html?v=1228nav" class="bottom-link">吉本営業マニュアル＆ベスト企画</a>
-    <a href="buzz100.html?v=1228nav" class="bottom-link">バズり動画ベスト100</a>
-    <a href="index.html?v=1228nav" class="bottom-link">TOPへ戻る</a>
+    <a href="manual-best.html?v=1228pouch" class="bottom-link">吉本営業マニュアル＆ベスト企画</a>
+    <a href="buzz100.html?v=1228pouch" class="bottom-link">バズり動画ベスト100</a>
+    <a href="index.html?v=1228pouch" class="bottom-link">TOPへ戻る</a>
   </div>
 
 </div><!-- /page-wrap -->
@@ -780,8 +828,8 @@ header nav a.nav-diagnosis-button:hover{filter:brightness(1.1)}
   <div class="ft-inner">
     <p>© 営業-1グランプリ 公式アーカイブ｜BSよしもと</p>
     <div style="display:flex;gap:20px">
-      <a href="index.html?v=1228nav">TOP</a>
-      <a href="timeline.html?v=1228nav">シリーズ年表</a>
+      <a href="index.html?v=1228pouch">TOP</a>
+      <a href="timeline.html?v=1228pouch">シリーズ年表</a>
     </div>
   </div>
 </footer>
